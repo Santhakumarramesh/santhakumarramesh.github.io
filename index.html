@@ -4,11 +4,10 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta name="theme-color" content="#0b0e14"/>
-<meta name="portfolio-revision" content="2026-03-quality-pass"/>
-<meta property="og:title" content="Santhakumar Ramesh | AI/ML Engineer"/>
-<meta property="og:description" content="NLP, RAG, production ML — demos and repos. Canonical source: this repo main branch index.html."/>
-<!-- og:image omitted until a dedicated headshot / 1200×630 card exists (casual outdoor photo reads weak at link-preview size) -->
-<title>Santhakumar Ramesh | AI/ML Engineer Portfolio</title>
+<meta name="portfolio-revision" content="2026-09-data-analyst"/>
+<meta property="og:title" content="Santhakumar Ramesh | Data Analyst"/>
+<meta property="og:description" content="SQL, Python, Power BI, and predictive analytics — research projects and dashboards."/>
+<title>Santhakumar Ramesh | Data Analyst Portfolio</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
@@ -77,7 +76,6 @@
         }
     </script>
 <style>
-        /* Fixed header: keep in-page anchors from hiding under nav */
         html { scroll-padding-top: 8rem; }
         @media (min-width: 768px) {
             html { scroll-padding-top: 6rem; }
@@ -107,11 +105,6 @@
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
         }
-        .gradient-text {
-            background: linear-gradient(135deg, #adc6ff 0%, #d0bcff 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
         .gradient-bg {
             background: linear-gradient(135deg, #4d8eff 0%, #571bc1 100%);
         }
@@ -120,9 +113,7 @@
         }
     </style>
 <style>
-    body {
-      min-height: max(884px, 100dvh);
-    }
+    body { min-height: max(884px, 100dvh); }
     @keyframes gradient-x {
       0%, 100% { background-position: 0% 50%; }
       50% { background-position: 100% 50%; }
@@ -154,18 +145,17 @@
 </head>
 <body class="selection:bg-primary-container selection:text-on-primary-container" data-site-year="2026">
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<!-- TopAppBar -->
 <header class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-xl border-b border-white/10 shadow-2xl shadow-blue-500/10">
 <div class="flex flex-wrap gap-y-3 gap-x-4 justify-between items-center px-4 sm:px-6 py-3 sm:py-4 max-w-7xl mx-auto">
 <a class="flex items-center gap-2 min-w-0 rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="/" aria-label="Santhakumar Ramesh — home">
-<span class="material-symbols-outlined text-blue-400 shrink-0" aria-hidden="true">terminal</span>
+<span class="material-symbols-outlined text-blue-400 shrink-0" aria-hidden="true">analytics</span>
 </a>
 <nav class="hidden md:flex gap-8 items-center text-sm font-medium" aria-label="Primary">
 <a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#impact">Impact</a>
-<a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#why-ml">Why hire</a>
 <a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#skills">Skills</a>
 <a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#projects">Projects</a>
 <a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#experience">Experience</a>
+<a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#certifications">Certifications</a>
 <a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#about">About</a>
 </nav>
 <details class="md:hidden relative z-[60]">
@@ -174,19 +164,19 @@
                 Menu
             </summary>
 <div class="absolute right-0 top-full mt-2 w-52 py-2 rounded-xl bg-slate-950/95 backdrop-blur-xl border border-white/10 shadow-xl flex flex-col" role="navigation" aria-label="Sections">
-<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white focus-visible:bg-white/10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary" href="#impact">Impact</a>
-<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white focus-visible:bg-white/10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary" href="#why-ml">Why hire</a>
-<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white focus-visible:bg-white/10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary" href="#skills">Skills</a>
-<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white focus-visible:bg-white/10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary" href="#projects">Projects</a>
-<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white focus-visible:bg-white/10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary" href="#experience">Experience</a>
-<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white focus-visible:bg-white/10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary" href="#about">About</a>
+<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white" href="#impact">Impact</a>
+<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white" href="#skills">Skills</a>
+<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white" href="#projects">Projects</a>
+<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white" href="#experience">Experience</a>
+<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white" href="#certifications">Certifications</a>
+<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white" href="#about">About</a>
 </div>
 </details>
-<a class="inline-flex items-center justify-center shrink-0 bg-primary-container text-on-primary-container px-3 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-bold active:scale-95 transition-transform duration-200 min-h-[40px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="Santhakumar_Ramesh_Resume_AIMLEngineer.pdf" download="Santhakumar_Ramesh_Resume_AIMLEngineer.pdf">Download Resume</a>
+<a class="inline-flex items-center justify-center shrink-0 bg-primary-container text-on-primary-container px-3 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-bold active:scale-95 transition-transform duration-200 min-h-[40px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="Santhakumar_Ramesh_Resume_DataAnalyst.pdf" download="Santhakumar_Ramesh_Resume_DataAnalyst.pdf">Download Resume</a>
 </div>
 </header>
 <main class="pt-32 md:pt-24" id="main-content" tabindex="-1">
-<!-- Hero Section -->
+<!-- Hero -->
 <section class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 md:py-32 grid md:grid-cols-12 gap-8 md:gap-12 items-center">
 <div class="md:col-span-7 space-y-8">
 <div class="flex flex-wrap items-center gap-4 sm:gap-6">
@@ -197,33 +187,33 @@
 </div>
 <div class="min-w-0">
 <p class="text-2xl sm:text-3xl font-bold text-on-surface tracking-tight">Santhakumar Ramesh</p>
-<p class="text-lg sm:text-xl font-bold bg-gradient-to-r from-blue-400 to-violet-400 bg-clip-text text-transparent font-['Space_Grotesk'] tracking-tight mt-1">AI/ML Engineer · MS Data Science (UB)</p>
+<p class="text-lg sm:text-xl font-bold bg-gradient-to-r from-blue-400 to-violet-400 bg-clip-text text-transparent font-['Space_Grotesk'] tracking-tight mt-1">Data Analyst · MS Data Science (UB)</p>
+<p class="text-sm text-on-surface-variant mt-1">Mount Pleasant, MI · STEM OPT authorized</p>
 </div>
 </div>
-<h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-headline font-bold leading-tight bg-gradient-to-r from-[#adc6ff] via-[#d0bcff] to-[#adc6ff] animate-gradient-x bg-clip-text text-transparent pb-2">AI/ML Engineer building NLP, RAG, and production-ready ML systems</h1>
-<p class="text-lg md:text-xl text-on-surface-variant max-w-2xl leading-relaxed">Python, FastAPI, Scikit-learn, PyTorch, LangGraph, Docker, AWS/Azure — from experimentation to deployment.</p>
+<h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-headline font-bold leading-tight bg-gradient-to-r from-[#adc6ff] via-[#d0bcff] to-[#adc6ff] animate-gradient-x bg-clip-text text-transparent pb-2">Turning complex datasets into clear, actionable insights</h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-2xl leading-relaxed">SQL, Python, Power BI, and Tableau — from exploratory analysis and predictive modeling to dashboards that help stakeholders decide with confidence.</p>
 <div class="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 pt-4">
 <a class="gradient-bg text-white px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/30 transition-all w-full sm:w-auto min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="#projects">View Projects <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span></a>
 <a class="bg-surface-container-highest text-on-surface px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl font-bold border border-outline-variant/20 hover:bg-surface-bright hover:-translate-y-1 hover:shadow-lg transition-all w-full sm:w-auto text-center min-h-[44px] inline-flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#contact">Contact Me</a>
 </div>
 </div>
 <div class="md:col-span-5 relative mt-8 md:mt-0">
-<!-- Bento Box Quick Stats -->
 <div class="grid grid-cols-2 gap-4 relative z-10">
   <div class="glass-card rounded-xl p-5 border border-primary/20 hover:border-primary/50 hover:-translate-y-1 transition-all shadow-xl flex flex-col justify-center">
-    <span class="material-symbols-outlined text-primary text-3xl mb-2">code_blocks</span>
-    <h4 class="text-2xl font-bold text-white">2+ Years</h4>
-    <p class="text-[10px] uppercase tracking-widest text-primary font-bold mt-1">Prod ML Exp</p>
-  </div>
-  <div class="glass-card rounded-xl p-5 border border-secondary/20 hover:border-secondary/50 hover:-translate-y-1 transition-all shadow-xl flex flex-col justify-center">
-    <span class="material-symbols-outlined text-secondary text-3xl mb-2">school</span>
+    <span class="material-symbols-outlined text-primary text-3xl mb-2">school</span>
     <h4 class="text-2xl font-bold text-white">MS Degree</h4>
-    <p class="text-[10px] uppercase tracking-widest text-secondary font-bold mt-1">Data Science</p>
+    <p class="text-[10px] uppercase tracking-widest text-primary font-bold mt-1">Data Science · UB</p>
   </div>
   <div class="glass-card rounded-xl p-5 border border-secondary/20 hover:border-secondary/50 hover:-translate-y-1 transition-all shadow-xl flex flex-col justify-center">
-    <span class="material-symbols-outlined text-secondary text-3xl mb-2">psychology</span>
-    <h4 class="text-xl font-bold text-white">NLP & RAG</h4>
-    <p class="text-[10px] uppercase tracking-widest text-secondary font-bold mt-1">Applied AI Stack</p>
+    <span class="material-symbols-outlined text-secondary text-3xl mb-2">database</span>
+    <h4 class="text-2xl font-bold text-white">10K+</h4>
+    <p class="text-[10px] uppercase tracking-widest text-secondary font-bold mt-1">Records Analyzed</p>
+  </div>
+  <div class="glass-card rounded-xl p-5 border border-secondary/20 hover:border-secondary/50 hover:-translate-y-1 transition-all shadow-xl flex flex-col justify-center">
+    <span class="material-symbols-outlined text-secondary text-3xl mb-2">query_stats</span>
+    <h4 class="text-xl font-bold text-white">85%+</h4>
+    <p class="text-[10px] uppercase tracking-widest text-secondary font-bold mt-1">Model Accuracy</p>
   </div>
   <div class="glass-card rounded-xl p-5 border border-primary/20 hover:border-primary/50 hover:-translate-y-1 transition-all shadow-xl flex flex-col justify-center bg-primary/5">
     <div class="flex items-center gap-2 mb-2">
@@ -234,32 +224,31 @@
       <span class="text-xs font-bold text-green-400 uppercase tracking-wider">Available</span>
     </div>
     <h4 class="text-sm font-bold text-white">Full-Time</h4>
-    <p class="text-[10px] uppercase tracking-widest text-primary font-bold mt-1">AI/ML Engineer</p>
+    <p class="text-[10px] uppercase tracking-widest text-primary font-bold mt-1">Data Analyst</p>
   </div>
 </div>
-<!-- Ambient Glow -->
-<div class="absolute -top-10 -right-10 w-64 h-64 bg-primary/30 blur-[120px] rounded-full animate-pulse-slow"></div>
-<div class="absolute -bottom-10 -left-10 w-64 h-64 bg-secondary/30 blur-[120px] rounded-full animate-pulse-slow"></div>
+<div class="absolute -top-10 -right-10 w-64 h-64 bg-primary/30 blur-[120px] rounded-full"></div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 bg-secondary/30 blur-[120px] rounded-full"></div>
 </div>
 </section>
-<!-- Proof strip (replaces decorative stat counters) -->
+<!-- Proof strip -->
 <section class="bg-surface-container-lowest border-y border-outline-variant/10">
 <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
 <div class="grid md:grid-cols-3 gap-6">
 <div class="rounded-xl border border-primary/20 bg-surface-container/60 p-6">
-<span class="material-symbols-outlined text-primary text-3xl mb-3">rocket_launch</span>
-<h3 class="font-headline font-bold text-lg text-on-surface mb-2">Deployed GenAI</h3>
-<p class="text-sm text-on-surface-variant">RAG apps with citation-based retrieval, live demos, and version-controlled backends.</p>
+<span class="material-symbols-outlined text-primary text-3xl mb-3">insights</span>
+<h3 class="font-headline font-bold text-lg text-on-surface mb-2">Predictive analytics</h3>
+<p class="text-sm text-on-surface-variant">Random Forest, XGBoost, and gradient boosting with cross-validation, SHAP explainability, and AUC/ROC evaluation.</p>
 </div>
 <div class="rounded-xl border border-outline-variant/20 bg-surface-container/60 p-6">
-<span class="material-symbols-outlined text-secondary text-3xl mb-3">account_tree</span>
-<h3 class="font-headline font-bold text-lg text-on-surface mb-2">Production ML pipelines</h3>
-<p class="text-sm text-on-surface-variant">Preprocessing → training → inference APIs; Docker, cloud, and validation workflows.</p>
+<span class="material-symbols-outlined text-secondary text-3xl mb-3">dashboard</span>
+<h3 class="font-headline font-bold text-lg text-on-surface mb-2">BI &amp; visualization</h3>
+<p class="text-sm text-on-surface-variant">Power BI and Tableau dashboards plus matplotlib/seaborn — KPIs stakeholders can explore without SQL.</p>
 </div>
 <div class="rounded-xl border border-outline-variant/20 bg-surface-container/60 p-6">
 <span class="material-symbols-outlined text-primary text-3xl mb-3">science</span>
-<h3 class="font-headline font-bold text-lg text-on-surface mb-2">Research + analytics</h3>
-<p class="text-sm text-on-surface-variant">Clinical staging, survey-weighted NHANES work, hospital BI dashboards — repos for audit.</p>
+<h3 class="font-headline font-bold text-lg text-on-surface mb-2">Public health research</h3>
+<p class="text-sm text-on-surface-variant">NHANES, TBIMS, and clinical datasets — survey-weighted analysis, covariate adjustment, and reproducible pipelines.</p>
 </div>
 </div>
 </div>
@@ -268,520 +257,339 @@
 <section class="max-w-7xl mx-auto px-4 sm:px-6 py-16 scroll-mt-24" id="impact">
 <h2 class="text-2xl md:text-3xl font-headline font-bold mb-8 text-center md:text-left">Selected Impact</h2>
 <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
-<div class="flex gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant/10"><span class="text-primary font-bold">1</span><p class="text-on-surface-variant">Built and deployed RAG applications with citation-based retrieval.</p></div>
-<div class="flex gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant/10"><span class="text-primary font-bold">2</span><p class="text-on-surface-variant">Shipped end-to-end ML workflows from preprocessing to inference APIs.</p></div>
-<div class="flex gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant/10"><span class="text-primary font-bold">3</span><p class="text-on-surface-variant">Python, SQL, PySpark, Docker, AWS, Azure across internships and projects.</p></div>
-<div class="flex gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant/10"><span class="text-primary font-bold">4</span><p class="text-on-surface-variant">ML applied to fraud detection, healthcare Q&amp;A, clinical staging, and analytics.</p></div>
+<div class="flex gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant/10"><span class="text-primary font-bold">1</span><p class="text-on-surface-variant">Analyzed 10,000+ records with SQL and Python to uncover trends supporting data-driven decisions.</p></div>
+<div class="flex gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant/10"><span class="text-primary font-bold">2</span><p class="text-on-surface-variant">Built predictive models (Random Forest, XGBoost) achieving 85%+ accuracy for strategic forecasting.</p></div>
+<div class="flex gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant/10"><span class="text-primary font-bold">3</span><p class="text-on-surface-variant">Automated ETL and reporting workflows, reducing manual analysis time by ~30%.</p></div>
+<div class="flex gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant/10"><span class="text-primary font-bold">4</span><p class="text-on-surface-variant">Communicated complex findings to non-technical stakeholders through dashboards and data storytelling.</p></div>
 </div>
 </section>
-<!-- About Section -->
+<!-- About -->
 <section class="max-w-7xl mx-auto px-4 sm:px-6 py-24 scroll-mt-24" id="about">
 <div class="flex flex-col md:flex-row gap-16 items-start">
 <div class="md:w-1/3 sticky top-32">
-<h2 class="text-4xl font-headline font-bold mb-4">Architecture of Intelligence</h2>
+<h2 class="text-4xl font-headline font-bold mb-4">About</h2>
 <div class="w-12 h-1 bg-primary rounded-full"></div>
 </div>
 <div class="md:w-2/3 space-y-8">
-<p class="text-2xl text-on-surface leading-relaxed">I build NLP, RAG, and production ML systems—models plus APIs, retrieval, and deployment—not just notebooks.</p>
+<p class="text-2xl text-on-surface leading-relaxed">Data Analyst passionate about uncovering insights from large datasets to solve practical business problems.</p>
+<p class="text-lg text-on-surface-variant leading-relaxed">Experienced in SQL, Python, and data visualization with a strong foundation in statistics and creative problem-solving. Comfortable working with datasets beyond Excel's limits, automating processes to improve efficiency, and collaborating cross-functionally with researchers and program managers.</p>
 </div>
 </div>
 </section>
-<!-- Why me for AI/ML roles -->
-<section class="bg-surface-container-low border-y border-outline-variant/10 py-20 scroll-mt-24" id="why-ml">
-<div class="max-w-7xl mx-auto px-4 sm:px-6">
-<h2 class="text-3xl font-headline font-bold mb-10 text-center">Why me for AI/ML roles</h2>
-<div class="grid md:grid-cols-3 gap-6">
-<div class="rounded-xl border border-primary/25 bg-surface-container p-6 text-center md:text-left">
-<span class="material-symbols-outlined text-primary text-4xl mb-4 block">deployed_code</span>
-<h3 class="text-lg font-bold text-on-surface mb-2">I build deployable systems</h3>
-<p class="text-sm text-on-surface-variant">FastAPI, Docker, cloud targets, and demos you can click—not only offline experiments.</p>
-</div>
-<div class="rounded-xl border border-outline-variant/20 bg-surface-container p-6 text-center md:text-left">
-<span class="material-symbols-outlined text-secondary text-4xl mb-4 block">hub</span>
-<h3 class="text-lg font-bold text-on-surface mb-2">NLP, classical ML, and GenAI</h3>
-<p class="text-sm text-on-surface-variant">From TF-IDF and XGBoost to LangGraph + FAISS + LLMs, with clear problem framing.</p>
-</div>
-<div class="rounded-xl border border-outline-variant/20 bg-surface-container p-6 text-center md:text-left">
-<span class="material-symbols-outlined text-primary text-4xl mb-4 block">psychology</span>
-<h3 class="text-lg font-bold text-on-surface mb-2">I explain tradeoffs</h3>
-<p class="text-sm text-on-surface-variant">Retrieval vs fine-tuning, eval caveats, and what I’d improve next—ready for technical interviews.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Core Competencies -->
+<!-- Skills -->
 <section class="max-w-7xl mx-auto px-4 sm:px-6 py-24 scroll-mt-24" id="skills">
-<h2 class="text-3xl font-headline font-bold mb-12 flex flex-wrap items-baseline gap-x-4 gap-y-2" aria-label="Core Competencies — Skills Matrix">
-<span>Core Competencies</span><span class="text-sm font-normal text-outline-variant font-body shrink-0">01 // Skills Matrix</span>
+<h2 class="text-3xl font-headline font-bold mb-12 flex flex-wrap items-baseline gap-x-4 gap-y-2">
+<span>Core Competencies</span><span class="text-sm font-normal text-outline-variant font-body shrink-0">Skills Matrix</span>
 </h2>
 <div class="grid md:grid-cols-3 gap-6">
-<!-- Skill Card 1 -->
-<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
-<span class="material-symbols-outlined text-primary mb-4 block group-hover:scale-110 transition-transform">analytics</span>
-<h3 class="text-xl font-bold mb-3">Machine Learning</h3>
-<p class="text-sm text-on-surface-variant mb-4">Supervised learning, validation, and error analysis on tabular and structured data.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Python</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Scikit-learn</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">XGBoost</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">LightGBM</span>
-</div>
-</div>
-<!-- Skill Card 2 -->
-<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
-<span class="material-symbols-outlined text-secondary mb-4 block group-hover:scale-110 transition-transform">language</span>
-<h3 class="text-xl font-bold mb-3">NLP</h3>
-<p class="text-sm text-on-surface-variant mb-4">Text preprocessing, TF‑IDF / embeddings, classification, and topic models for real datasets.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">SpaCy</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Transformers</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">NLTK</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Topic Modeling</span>
-</div>
-</div>
-<!-- Skill Card 3 -->
-<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
-<span class="material-symbols-outlined text-primary mb-4 block group-hover:scale-110 transition-transform">psychology</span>
-<h3 class="text-xl font-bold mb-3">Generative AI / RAG</h3>
-<p class="text-sm text-on-surface-variant mb-4">RAG pipelines: retrieval, orchestration (e.g. LangGraph), vector search, and lightweight eval.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">LangChain</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">FAISS</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">GPT-4o</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">LLM Eval</span>
-</div>
-</div>
-<!-- Skill Card 4 -->
-<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
-<span class="material-symbols-outlined text-secondary mb-4 block group-hover:scale-110 transition-transform">inventory_2</span>
-<h3 class="text-xl font-bold mb-3">MLOps</h3>
-<p class="text-sm text-on-surface-variant mb-4">Dockerized services, CI hooks, and tracked experiments for repeatable deploys.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Docker</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Kubernetes</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">CI/CD</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">MLflow</span>
-</div>
-</div>
-<!-- Skill Card 5 -->
 <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
 <span class="material-symbols-outlined text-primary mb-4 block group-hover:scale-110 transition-transform">database</span>
-<h3 class="text-xl font-bold mb-3">Data Engineering</h3>
-<p class="text-sm text-on-surface-variant mb-4">SQL, Spark, and ETL with checks so downstream analytics and models see clean inputs.</p>
+<h3 class="text-xl font-bold mb-3">SQL &amp; Data Tools</h3>
+<p class="text-sm text-on-surface-variant mb-4">Complex queries, joins, optimization, and ETL across PostgreSQL and large-scale datasets.</p>
 <div class="flex flex-wrap gap-2">
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">SQL / NoSQL</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Spark</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">PostgreSQL</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">SQL</span>
 <span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">ETL</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Data Validation</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Excel Advanced</span>
 </div>
 </div>
-<!-- Skill Card 6 -->
 <div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
-<span class="material-symbols-outlined text-secondary mb-4 block group-hover:scale-110 transition-transform">cloud_upload</span>
-<h3 class="text-xl font-bold mb-3">Cloud Deployment</h3>
-<p class="text-sm text-on-surface-variant mb-4">AWS / Azure for containers, APIs, and managed services backing ML apps.</p>
+<span class="material-symbols-outlined text-secondary mb-4 block group-hover:scale-110 transition-transform">code</span>
+<h3 class="text-xl font-bold mb-3">Python &amp; R</h3>
+<p class="text-sm text-on-surface-variant mb-4">pandas, NumPy, scikit-learn, statsmodels for analysis, modeling, and workflow automation.</p>
 <div class="flex flex-wrap gap-2">
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">AWS</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Azure</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Serverless</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">API Gateway</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">pandas</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">NumPy</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">scikit-learn</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">R</span>
+</div>
+</div>
+<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
+<span class="material-symbols-outlined text-primary mb-4 block group-hover:scale-110 transition-transform">bar_chart</span>
+<h3 class="text-xl font-bold mb-3">Data Visualization &amp; BI</h3>
+<p class="text-sm text-on-surface-variant mb-4">Interactive dashboards and data storytelling for technical and non-technical audiences.</p>
+<div class="flex flex-wrap gap-2">
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Power BI</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Tableau</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">matplotlib</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">seaborn</span>
+</div>
+</div>
+<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
+<span class="material-symbols-outlined text-secondary mb-4 block group-hover:scale-110 transition-transform">analytics</span>
+<h3 class="text-xl font-bold mb-3">Statistical Analysis</h3>
+<p class="text-sm text-on-surface-variant mb-4">Descriptive and inferential statistics, hypothesis testing, regression, and covariate adjustment.</p>
+<div class="flex flex-wrap gap-2">
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Hypothesis Testing</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Regression</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">EDA</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Cross-Validation</span>
+</div>
+</div>
+<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
+<span class="material-symbols-outlined text-primary mb-4 block group-hover:scale-110 transition-transform">model_training</span>
+<h3 class="text-xl font-bold mb-3">Predictive Modeling</h3>
+<p class="text-sm text-on-surface-variant mb-4">Classification and forecasting with interpretable models and feature importance analysis.</p>
+<div class="flex flex-wrap gap-2">
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Random Forest</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">XGBoost</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Logistic Regression</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">SHAP</span>
+</div>
+</div>
+<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
+<span class="material-symbols-outlined text-secondary mb-4 block group-hover:scale-110 transition-transform">health_and_safety</span>
+<h3 class="text-xl font-bold mb-3">Healthcare &amp; Research Data</h3>
+<p class="text-sm text-on-surface-variant mb-4">NHANES, TBIMS, clinical and public health datasets with survey design awareness.</p>
+<div class="flex flex-wrap gap-2">
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">NHANES</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">TBIMS</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Epidemiology</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Git</span>
 </div>
 </div>
 </div>
 </section>
-<!-- Production Mindset Strip -->
-<section class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
-<div class="rounded-xl border border-outline-variant/20 bg-surface-container/50 p-6 sm:p-8">
-<h3 class="text-xl font-headline font-bold mb-6 flex flex-wrap items-center gap-2" aria-label="Built with an engineering mindset">
-<span class="material-symbols-outlined text-primary shrink-0" aria-hidden="true">verified</span>
-<span>Built with an engineering mindset</span>
-</h3>
-<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 text-sm">
-<div class="flex gap-3">
-<span class="text-primary shrink-0">→</span>
-<p class="text-on-surface-variant">API-first ML app development with FastAPI</p>
-</div>
-<div class="flex gap-3">
-<span class="text-primary shrink-0">→</span>
-<p class="text-on-surface-variant">Retrieval pipelines with citation-based answers</p>
-</div>
-<div class="flex gap-3">
-<span class="text-primary shrink-0">→</span>
-<p class="text-on-surface-variant">Experimentation with model comparison and validation</p>
-</div>
-<div class="flex gap-3">
-<span class="text-primary shrink-0">→</span>
-<p class="text-on-surface-variant">Dockerized deployment and version-controlled workflows</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Experience: one block per role (no split-column duplicate headings) -->
+<!-- Experience -->
 <section class="bg-surface-container-low py-24 scroll-mt-24" id="experience">
 <div class="max-w-7xl mx-auto px-4 sm:px-6">
 <div class="max-w-3xl">
-<h2 class="text-3xl font-headline font-bold mb-12">Professional Trajectory</h2>
+<h2 class="text-3xl font-headline font-bold mb-12">Experience &amp; Education</h2>
 <div class="space-y-10">
-<!-- DXC -->
 <article class="rounded-xl border border-outline-variant/20 bg-surface-container/40 p-6 md:p-8">
 <header class="mb-4 pb-4 border-b border-outline-variant/15">
-<h3 class="text-xl font-bold text-on-surface" id="exp-dxc">DXC Technology</h3>
-<p class="text-primary font-medium mt-1">AI / Machine Learning Engineer Intern</p>
-<p class="text-sm text-on-surface-variant mt-2">USA · Jan 2026 – Present</p>
+<h3 class="text-xl font-bold text-on-surface">University at Buffalo — School of Public Health</h3>
+<p class="text-primary font-medium mt-1">Research Data Analyst</p>
+<p class="text-sm text-on-surface-variant mt-2">Buffalo, NY · Aug 2025 – July 2026</p>
 </header>
 <ul class="space-y-2.5 text-on-surface-variant text-sm list-disc list-outside pl-5">
-<li>Design and evaluate ML for forecasting and analytics (Python, Scikit-learn, TensorFlow, PyTorch).</li>
-<li>Build SQL and PySpark pipelines for batch and near real-time inference.</li>
-<li>CNN/LSTM work for patterns and time series; deploy with Docker, Kubernetes, AWS, Azure; dashboards for validation.</li>
+<li>Analyze 10,000+ records using SQL and Python to uncover trends supporting data-driven decisions and program optimization.</li>
+<li>Build predictive models (Random Forest, XGBoost) achieving 85%+ accuracy to identify key drivers and forecast outcomes.</li>
+<li>Automate data processing workflows, reducing manual analysis time by ~30% across research programs.</li>
+<li>Create Power BI, Tableau, and Python visualizations; collaborate with epidemiologists and program managers on actionable insights.</li>
 </ul>
 <p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-wider mt-4 mb-2">Tech</p>
 <div class="flex flex-wrap gap-2 text-[10px]">
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Python</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">TensorFlow</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">PyTorch</span>
 <span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">SQL</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">PySpark</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Docker</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Kubernetes</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">AWS</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Azure</span>
+<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Python</span>
+<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Power BI</span>
+<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Tableau</span>
+<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">XGBoost</span>
+<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">pandas</span>
 </div>
 </article>
-<!-- Mphasis -->
 <article class="rounded-xl border border-outline-variant/20 bg-surface-container/40 p-6 md:p-8">
 <header class="mb-4 pb-4 border-b border-outline-variant/15">
-<h3 class="text-xl font-bold text-on-surface" id="exp-mphasis">Mphasis</h3>
-<p class="text-secondary font-medium mt-1">Machine Learning Engineer</p>
-<p class="text-sm text-on-surface-variant mt-2">India · Intern Aug–Dec 2023 · Full-time Jan 2024–Dec 2024</p>
+<h3 class="text-xl font-bold text-on-surface">University at Buffalo</h3>
+<p class="text-secondary font-medium mt-1">MPS in Data Science &amp; Applications</p>
+<p class="text-sm text-on-surface-variant mt-2">Jan 2025 – Dec 2025 · GPA 3.097</p>
 </header>
 <ul class="space-y-2.5 text-on-surface-variant text-sm list-disc list-outside pl-5">
-<li>Developed ML models in Python and Scikit-learn for classification and regression; built preprocessing and feature engineering pipelines.</li>
-<li>Applied NLP: text preprocessing, TF-IDF, sentiment analysis.</li>
-<li>Processed high-volume data with Apache Spark; deployed models with Docker and CI/CD.</li>
+<li>Coursework: Statistical Data Mining, Deep Learning, Data Models &amp; Query Language.</li>
+<li>Graduate research projects in public health analytics, predictive modeling, and BI dashboards.</li>
 </ul>
-<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-wider mt-4 mb-2">Tech</p>
-<div class="flex flex-wrap gap-2 text-[10px]">
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Python</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Scikit-learn</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Spark</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-secondary">NLP</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Docker</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-secondary">CI/CD</span>
-</div>
 </article>
-<!-- UB -->
 <article class="rounded-xl border border-outline-variant/20 bg-surface-container/40 p-6 md:p-8">
 <header class="mb-4 pb-4 border-b border-outline-variant/15">
-<h3 class="text-xl font-bold text-on-surface" id="exp-ub">University at Buffalo</h3>
-<p class="text-primary font-medium mt-1">MS in Data Science &amp; Applications</p>
-<p class="text-sm text-on-surface-variant mt-2">Jan 2025 – Dec 2025 · Graduated</p>
+<h3 class="text-xl font-bold text-on-surface">Rajalakshmi Engineering College</h3>
+<p class="text-primary font-medium mt-1">B.E., Electronics &amp; Communication Engineering</p>
+<p class="text-sm text-on-surface-variant mt-2">Chennai, India · Oct 2020 – May 2024 · CGPA 7.83</p>
 </header>
-<ul class="space-y-2.5 text-on-surface-variant text-sm list-disc list-outside pl-5">
-<li>Coursework: Statistical Data Mining I &amp; II, Deep Learning, Data Models &amp; Query Language, Data Intensive Computing.</li>
-<li>GPA: 3.097</li>
-</ul>
-<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-wider mt-4 mb-2">Tech</p>
-<div class="flex flex-wrap gap-2 text-[10px]">
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Python</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Deep Learning</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">SQL</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Statistical ML</span>
-</div>
 </article>
 </div>
 </div>
 </div>
 </section>
-<!-- Featured Projects -->
+<!-- Projects -->
 <section class="max-w-7xl mx-auto px-4 sm:px-6 py-24 scroll-mt-24" id="projects">
-<h2 class="text-3xl font-headline font-bold mb-12">Deployments &amp; Lab Work</h2>
-<div class="grid md:grid-cols-3 gap-8">
-<!-- CareCopilot AI - Interview Anchor (position 1) -->
+<h2 class="text-3xl font-headline font-bold mb-12">Analytics &amp; Research Projects</h2>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
 <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-48 bg-surface-container-high relative overflow-hidden group">
-<img alt="" class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-500" role="presentation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwvEEMvOFt0CjL8mvbBvmsIguwam7msmPBSM4wPVMTFHDc_VDZQTmeAWYRz7yyDJiB4tGbGDnvjYn8qZkchxpTVETCjhEVkZI1oHJY-wgP6ph0FqCT8C74nNJeRjLa2XGTP7WTe3uNnjWv4Egi0VmH67xbee4ppWCbXI8K93-QFO1MvIRQSEjtdCAkkY9QCUVVJVfngVd48zPh3eukhVBNfC1cf9VOazqKya8pKJWxrMMOQMNXCBmEtSwdeo8pr4sIRzuHrVJ06Uc"/>
-<div class="absolute inset-0 bg-gradient-to-t from-surface-container to-transparent"></div>
+<div class="h-40 bg-gradient-to-br from-primary/20 to-secondary/20 relative">
 <div class="absolute bottom-4 left-4">
-<span class="text-[10px] px-2 py-1 rounded-md bg-secondary/20 text-secondary font-bold backdrop-blur-md">RAG + LANGGRAPH</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-primary/20 text-primary font-bold backdrop-blur-md">TBIMS · ML</span>
 </div>
 </div>
-<div class="p-6 flex-grow space-y-4">
-<h3 class="text-xl font-bold">CareCopilot AI — Healthcare RAG Assistant</h3>
-<div class="text-xs text-on-surface-variant space-y-2 leading-relaxed">
-<p><span class="text-primary font-bold">Problem</span> — Medical Q&amp;A must be grounded in source documents.</p>
-<p><span class="text-primary font-bold">System design</span> — LangGraph + FAISS retrieval + GPT-4o; citations returned with answers.</p>
-<p><span class="text-primary font-bold">Result</span> — Public demo (Vercel); JWT RBAC in API. Details in repo.</p>
-</div>
-<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-wider mt-3 mb-1">Stack</p>
+<div class="p-6 flex-grow space-y-3">
+<h3 class="text-lg font-bold">Long-Term Cognitive Outcomes After Military TBI</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">Analyzed 1,109 TBIMS participants with gradient boosting, cross-validation, and SHAP to evaluate predictors of long-term cognitive impairment beyond acute severity alone.</p>
 <div class="flex flex-wrap gap-2">
-<span class="text-[10px] font-bold text-outline">FASTAPI</span>
-<span class="text-[10px] font-bold text-outline">FAISS</span>
-<span class="text-[10px] font-bold text-outline">LANGGRAPH</span>
-<span class="text-[10px] font-bold text-outline">GPT-4o</span>
-</div>
-<details class="group/details mt-4">
-<summary class="text-xs font-bold text-primary cursor-pointer list-none flex items-center gap-1 [&::-webkit-details-marker]:hidden">Engineering depth</summary>
-<div class="mt-3 pt-3 border-t border-outline-variant/20 space-y-2 text-xs text-on-surface-variant">
-<p><strong>Stack:</strong> FastAPI, FAISS, LangGraph, GPT-4o, Docker</p>
-<p><strong>Why this approach:</strong> Retrieval for grounded answers, citation support, modular pipeline for maintainability.</p>
-<p><strong>What I'd improve:</strong> Evaluation harness for RAG metrics, response caching, stronger auth, observability (tracing, latency metrics).</p>
-</div>
-</details>
-</div>
-<div class="p-6 pt-0 flex flex-col sm:flex-row gap-3 sm:gap-4">
-<a class="w-full sm:flex-1 flex flex-col items-center justify-center gap-0.5 py-2.5 sm:py-2 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="https://carecopilot-ai-eight.vercel.app" target="_blank" rel="noopener noreferrer">Live<span class="text-[9px] font-normal text-on-surface-variant/70">Hosted app</span></a>
-<a class="w-full sm:flex-1 flex flex-col items-center justify-center gap-0.5 py-2.5 sm:py-2 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="https://github.com/Santhakumarramesh/healthcare-rag-agent" target="_blank" rel="noopener noreferrer">GitHub<span class="text-[9px] font-normal text-on-surface-variant/70">Source</span></a>
+<span class="text-[10px] font-bold text-outline">XGBOOST</span>
+<span class="text-[10px] font-bold text-outline">SHAP</span>
+<span class="text-[10px] font-bold text-outline">CROSS-VAL</span>
 </div>
 </div>
-<!-- JobGuard AI - Interview Anchor (position 2) -->
+</div>
 <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-48 bg-surface-container-high relative overflow-hidden group">
-<img alt="" class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-500" role="presentation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXdRVOrl0XDNCdR0ksNXaFRWVlqUTRczJOlAc7CptAvFVIu1SoX9uvakryzq37dGL51UJehPN-u77PfX3SyPC3sO3OM6Rk2QGcGK7q7CY_TgXi7NTyyOtfLgF4t8psaOojdN0Evdac-K6KT5lOPJSwLay_a3dT7ciYBoUuULrSeZ4PM-AxszbUgAjaVdFRtHlBUM0ID2bazP-AiRNAvvgVBEBsrYwxjJUpmi4Ck7rvnNx7uRacaoSgF2sUV7puk-KaI9dezewGp2I"/>
-<div class="absolute inset-0 bg-gradient-to-t from-surface-container to-transparent"></div>
+<div class="h-40 bg-gradient-to-br from-secondary/20 to-primary/20 relative">
 <div class="absolute bottom-4 left-4">
-<span class="text-[10px] px-2 py-1 rounded-md bg-primary/20 text-primary font-bold backdrop-blur-md">NLP + FRAUD DETECTION</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-secondary/20 text-secondary font-bold backdrop-blur-md">NHANES</span>
 </div>
 </div>
-<div class="p-6 flex-grow space-y-4">
-<h3 class="text-xl font-bold">JobGuard AI — Fake Job Posting Detector</h3>
-<div class="text-xs text-on-surface-variant space-y-2 leading-relaxed">
-<p><span class="text-primary font-bold">Problem</span> — Flag fraudulent job postings from text with high precision.</p>
-<p><span class="text-primary font-bold">System design</span> — TF-IDF + Random Forest on 18K+ dataset, with a reusable FastAPI inference package.</p>
-<p><span class="text-primary font-bold">Result</span> — 98.4% accuracy (97.5% precision); features a live web analyzer.</p>
-</div>
-<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-wider mt-3 mb-1">Stack</p>
+<div class="p-6 flex-grow space-y-3">
+<h3 class="text-lg font-bold">Heavy Metal Exposure &amp; Functional Disability</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">NHANES 2011–2016 analysis linking blood metal concentrations to functional disability with covariate-adjusted statistical and ML models.</p>
 <div class="flex flex-wrap gap-2">
-<span class="text-[10px] font-bold text-outline">PYTHON</span>
-<span class="text-[10px] font-bold text-outline">SKLEARN</span>
-<span class="text-[10px] font-bold text-outline">FASTAPI</span>
-<span class="text-[10px] font-bold text-outline">TF-IDF</span>
-</div>
-<details class="group/details mt-4">
-<summary class="text-xs font-bold text-primary cursor-pointer list-none flex items-center gap-1 [&::-webkit-details-marker]:hidden">Engineering depth</summary>
-<div class="mt-3 pt-3 border-t border-outline-variant/20 space-y-2 text-xs text-on-surface-variant">
-<p><strong>Stack:</strong> Python, Scikit-learn, TF-IDF, Random Forest, FastAPI</p>
-<p><strong>Why this approach:</strong> Interpretable features, fast inference without GPU; suitable for real-time detection.</p>
-<p><strong>What I'd improve:</strong> Model comparison (RF vs XGBoost), threshold tuning, A/B test framework for precision–recall tradeoff.</p>
-</div>
-</details>
-</div>
-<div class="p-6 pt-0 flex flex-col sm:flex-row gap-3 sm:gap-4">
-<a class="w-full sm:flex-1 flex flex-col items-center justify-center gap-0.5 py-2.5 sm:py-2 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="https://santhakumarramesh.github.io/jobguard-ai/" target="_blank" rel="noopener noreferrer">Live<span class="text-[9px] font-normal text-on-surface-variant/70">Hosted app</span></a>
-<a class="w-full sm:flex-1 flex flex-col items-center justify-center gap-0.5 py-2.5 sm:py-2 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="https://github.com/Santhakumarramesh/jobguard-ai" target="_blank" rel="noopener noreferrer">GitHub<span class="text-[9px] font-normal text-on-surface-variant/70">Source</span></a>
+<span class="text-[10px] font-bold text-outline">NHANES</span>
+<span class="text-[10px] font-bold text-outline">REGRESSION</span>
+<span class="text-[10px] font-bold text-outline">ML</span>
 </div>
 </div>
-<!-- GodsView Trading Intelligence -->
+<div class="p-6 pt-0">
+<a class="w-full flex items-center justify-center py-2.5 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px]" href="https://github.com/Santhakumarramesh/occupational-exposure-NHANES" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+</div>
 <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-48 bg-surface-container-high relative overflow-hidden group">
-<div class="w-full h-full bg-gradient-to-br from-secondary/20 to-primary/20 group-hover:scale-105 transition-transform duration-500"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-surface-container to-transparent"></div>
-<div class="absolute bottom-4 left-4">
-<span class="text-[10px] px-2 py-1 rounded-md bg-secondary/20 text-secondary font-bold backdrop-blur-md">TRADING AI</span>
-</div>
-</div>
-<div class="p-6 flex-grow space-y-4">
-<h3 class="text-xl font-bold">GodsView — AI Trading Intelligence Dashboard</h3>
-<div class="text-xs text-on-surface-variant space-y-2 leading-relaxed">
-<p><span class="text-primary font-bold">Problem</span> — Combine structural analysis, order flow, recall, and ML outputs into a unified trade decision pipeline.</p>
-<p><span class="text-primary font-bold">System design</span> — React dashboard with Express API, WebSocket streams, and a 6-layer hybrid AI (Structure → Flow → Recall → ML → Claude → Risk).</p>
-<p><span class="text-primary font-bold">Result</span> — Composite quality gate (Q &gt;= 0.75) ensuring strict risk controls; real-time dashboard at `/brain`.</p>
-</div>
-<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-wider mt-3 mb-1">Stack</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] font-bold text-outline">REACT / TS</span>
-<span class="text-[10px] font-bold text-outline">NODE.JS</span>
-<span class="text-[10px] font-bold text-outline">POSTGRESQL</span>
-<span class="text-[10px] font-bold text-outline">ML / CLAUDE AI</span>
-</div>
-<details class="group/details mt-4">
-<summary class="text-xs font-bold text-primary cursor-pointer list-none flex items-center gap-1 [&::-webkit-details-marker]:hidden">Engineering depth</summary>
-<div class="mt-3 pt-3 border-t border-outline-variant/20 space-y-2 text-xs text-on-surface-variant">
-<p><strong>Stack:</strong> React, TypeScript, Express, WebSocket, PostgreSQL, logistic regression, Claude AI.</p>
-<p><strong>Why this approach:</strong> Multi-layer scoring gates noisy signals and enforces a strict risk policy before execution.</p>
-<p><strong>What I'd improve:</strong> Full public cloud deployment and automated strategy regression tests.</p>
-</div>
-</details>
-</div>
-<div class="p-6 pt-0 flex flex-col sm:flex-row gap-3 sm:gap-4">
-<a class="w-full sm:flex-1 flex flex-col items-center justify-center gap-0.5 py-2.5 sm:py-2 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="http://localhost:5173/brain" target="_blank" rel="noopener noreferrer">Live<span class="text-[9px] font-normal text-on-surface-variant/70">Hosted app</span></a>
-<a class="w-full sm:flex-1 flex flex-col items-center justify-center gap-0.5 py-2.5 sm:py-2 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="https://github.com/Santhakumarramesh/Godsview" target="_blank" rel="noopener noreferrer">GitHub<span class="text-[9px] font-normal text-on-surface-variant/70">Source</span></a>
-</div>
-</div>
-<!-- Motor Balance Analysis -->
-<div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-48 bg-surface-container-high relative overflow-hidden group">
-<div class="w-full h-full bg-gradient-to-br from-primary/20 to-secondary/20 group-hover:scale-105 transition-transform duration-500"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-surface-container to-transparent"></div>
+<div class="h-40 bg-gradient-to-br from-primary/15 to-secondary/15 relative">
 <div class="absolute bottom-4 left-4">
 <span class="text-[10px] px-2 py-1 rounded-md bg-primary/20 text-primary font-bold backdrop-blur-md">CLINICAL ML</span>
 </div>
 </div>
-<div class="p-6 flex-grow space-y-4">
-<h3 class="text-xl font-bold">Motor Balance Analysis — PD vs Welders</h3>
-<div class="text-xs text-on-surface-variant space-y-2 leading-relaxed">
-<p><span class="text-primary font-bold">Problem</span> — Stage motor balance from clinical scales (BBS, Mini-BEST, FES).</p>
-<p><span class="text-primary font-bold">System design</span> — XGBoost + LOOCV; staging informed by PD literature.</p>
-<p><span class="text-primary font-bold">Result</span> — 80% binary accuracy; 93.3% within-one-stage (see repo).</p>
-</div>
-<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-wider mt-3 mb-1">Stack</p>
+<div class="p-6 flex-grow space-y-3">
+<h3 class="text-lg font-bold">Motor Balance Phenotypes in Welders</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">Cross-sectional study (n=30) projecting welder balance into Hoehn &amp; Yahr severity space using a Parkinson's-trained predictive framework.</p>
 <div class="flex flex-wrap gap-2">
-<span class="text-[10px] font-bold text-outline">PYTHON</span>
 <span class="text-[10px] font-bold text-outline">XGBOOST</span>
 <span class="text-[10px] font-bold text-outline">LOOCV</span>
 </div>
-<details class="group/details mt-4">
-<summary class="text-xs font-bold text-primary cursor-pointer list-none flex items-center gap-1 [&::-webkit-details-marker]:hidden">Engineering depth</summary>
-<div class="mt-3 pt-3 border-t border-outline-variant/20 space-y-2 text-xs text-on-surface-variant">
-<p><strong>Stack:</strong> Python, XGBoost, pandas, LOOCV</p>
-<p><strong>Why this approach:</strong> Small clinical dataset; LOOCV suited to small‑n validation; interpretable staging aligned with Parkinson's literature.</p>
-<p><strong>What I'd improve:</strong> Cross-site validation, feature importance analysis, deployment for clinical triage use.</p>
 </div>
-</details>
-</div>
-<div class="p-6 pt-0 flex flex-col sm:flex-row gap-3 sm:gap-4">
-<a class="w-full sm:flex-1 flex flex-col items-center justify-center gap-0.5 py-2.5 sm:py-2 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="https://github.com/Santhakumarramesh/motor-balance-pd-welders" target="_blank" rel="noopener noreferrer">GitHub<span class="text-[9px] font-normal text-on-surface-variant/70">Source</span></a>
+<div class="p-6 pt-0">
+<a class="w-full flex items-center justify-center py-2.5 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px]" href="https://github.com/Santhakumarramesh/motor-balance-pd-welders" target="_blank" rel="noopener noreferrer">GitHub</a>
 </div>
 </div>
-<!-- Occupational Heavy Metal -->
 <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-48 bg-surface-container-high relative overflow-hidden group">
-<div class="w-full h-full bg-gradient-to-br from-secondary/20 to-primary/20 group-hover:scale-105 transition-transform duration-500"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-surface-container to-transparent"></div>
+<div class="h-40 bg-gradient-to-br from-secondary/15 to-primary/15 relative">
 <div class="absolute bottom-4 left-4">
-<span class="text-[10px] px-2 py-1 rounded-md bg-secondary/20 text-secondary font-bold backdrop-blur-md">PUBLIC HEALTH ML</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-secondary/20 text-secondary font-bold backdrop-blur-md">BI &amp; SQL</span>
 </div>
 </div>
-<div class="p-6 flex-grow space-y-4">
-<h3 class="text-xl font-bold">Occupational Heavy Metal Exposure &amp; Fall Risk</h3>
-<div class="text-xs text-on-surface-variant space-y-2 leading-relaxed">
-<p><span class="text-primary font-bold">Problem</span> — Relate occupational metal exposure to fall risk (NHANES).</p>
-<p><span class="text-primary font-bold">System design</span> — Survey-weighted XGBoost; reproducible pipeline in repo.</p>
-<p><span class="text-primary font-bold">Result</span> — 87% accuracy in study setup; manuscript in progress.</p>
-</div>
-<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-wider mt-3 mb-1">Stack</p>
+<div class="p-6 flex-grow space-y-3">
+<h3 class="text-lg font-bold">Hospital Operations Analytics</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">SQL-driven performance analysis, Power BI dashboards, and automated ETL reducing manual reporting time by ~30%.</p>
 <div class="flex flex-wrap gap-2">
-<span class="text-[10px] font-bold text-outline">PYTHON</span>
-<span class="text-[10px] font-bold text-outline">XGBOOST</span>
-<span class="text-[10px] font-bold text-outline">NHANES</span>
-</div>
-<details class="group/details mt-4">
-<summary class="text-xs font-bold text-primary cursor-pointer list-none flex items-center gap-1 [&::-webkit-details-marker]:hidden">Engineering depth</summary>
-<div class="mt-3 pt-3 border-t border-outline-variant/20 space-y-2 text-xs text-on-surface-variant">
-<p><strong>Dataset / caveats:</strong> NHANES survey design and weights; metrics are study-specific—see repo for splits and validation.</p>
-<p><strong>What I'd improve:</strong> External validation cohorts, clearer uncertainty reporting for policy-facing outputs.</p>
-</div>
-</details>
-</div>
-<div class="p-6 pt-0 flex flex-col sm:flex-row gap-3 sm:gap-4">
-<a class="w-full sm:flex-1 flex flex-col items-center justify-center gap-0.5 py-2.5 sm:py-2 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="https://github.com/Santhakumarramesh/occupational-exposure-NHANES" target="_blank" rel="noopener noreferrer">GitHub<span class="text-[9px] font-normal text-on-surface-variant/70">Source</span></a>
-</div>
-</div>
-<!-- Hospital Analytics -->
-<div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-48 bg-surface-container-high relative overflow-hidden group">
-<div class="w-full h-full bg-gradient-to-br from-primary/15 to-secondary/15 group-hover:scale-105 transition-transform duration-500"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-surface-container to-transparent"></div>
-<div class="absolute bottom-4 left-4">
-<span class="text-[10px] px-2 py-1 rounded-md bg-primary/20 text-primary font-bold backdrop-blur-md">BI &amp; ANALYTICS</span>
-</div>
-</div>
-<div class="p-6 flex-grow space-y-4">
-<h3 class="text-xl font-bold">Hospital Operations Analytics</h3>
-<div class="text-xs text-on-surface-variant space-y-2 leading-relaxed">
-<p><span class="text-primary font-bold">Problem</span> — Turn visit/billing data into operational views.</p>
-<p><span class="text-primary font-bold">System design</span> — SQLite ETL → five Tableau dashboards.</p>
-<p><span class="text-primary font-bold">Result</span> — 50K+ rows, 15+ KPIs (revenue, providers, visits); code in repo.</p>
-</div>
-<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-wider mt-3 mb-1">Stack</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] font-bold text-outline">TABLEAU</span>
 <span class="text-[10px] font-bold text-outline">SQL</span>
+<span class="text-[10px] font-bold text-outline">POWER BI</span>
 <span class="text-[10px] font-bold text-outline">ETL</span>
 </div>
-<details class="group/details mt-4">
-<summary class="text-xs font-bold text-primary cursor-pointer list-none flex items-center gap-1 [&::-webkit-details-marker]:hidden">Engineering depth</summary>
-<div class="mt-3 pt-3 border-t border-outline-variant/20 space-y-2 text-xs text-on-surface-variant">
-<p><strong>Scope:</strong> Analytics / BI portfolio piece; sample-scale data documented in repo.</p>
-<p><strong>What I'd improve:</strong> Pipeline automation, data quality checks, and role-based dashboard access.</p>
 </div>
-</details>
-</div>
-<div class="p-6 pt-0 flex flex-col sm:flex-row gap-3 sm:gap-4">
-<a class="w-full sm:flex-1 flex flex-col items-center justify-center gap-0.5 py-2.5 sm:py-2 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="https://github.com/Santhakumarramesh/Hospital-Visit-Analysis" target="_blank" rel="noopener noreferrer">GitHub<span class="text-[9px] font-normal text-on-surface-variant/70">Source</span></a>
+<div class="p-6 pt-0">
+<a class="w-full flex items-center justify-center py-2.5 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px]" href="https://github.com/Santhakumarramesh/Hospital-Visit-Analysis" target="_blank" rel="noopener noreferrer">GitHub</a>
 </div>
 </div>
-<!-- Smart Grievance System -->
 <div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-48 bg-surface-container-high relative overflow-hidden group">
-<img alt="" class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-500" role="presentation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH1g41VXU9Uhkr5bHMsME76o9UxlHnftGbIRUkXb8mV-zfdaxK2VnZy6LLsdwBmIY5KTp-Y45YvPGaZn8vliVe380gqZyc-xZ5RYyG-nVMVARBztxiPR9QZ6N2to737CTXnORuQkwSJaa2-yZh4TP2jrOtVT2HKSboKxuXER6nzkiMOSiWxyH_ze8fObpEPnEYJs2NHGk3wYWyuHxbEnQ_aFfj_6qs7rSE-4Wma1uXHG9n50EWvbFA0o3usE2bocx8yas4Jbec8JE"/>
-<div class="absolute inset-0 bg-gradient-to-t from-surface-container to-transparent"></div>
+<div class="h-40 bg-gradient-to-br from-primary/20 to-secondary/20 relative">
 <div class="absolute bottom-4 left-4">
-<span class="text-[10px] px-2 py-1 rounded-md bg-primary/20 text-primary font-bold backdrop-blur-md">NLP + AI ROUTING</span>
+<span class="text-[10px] px-2 py-1 rounded-md bg-primary/20 text-primary font-bold backdrop-blur-md">PREDICTIVE</span>
 </div>
 </div>
-<div class="p-6 flex-grow space-y-4">
-<h3 class="text-xl font-bold">Smart Grievance System — AI Complaint Routing</h3>
-<div class="text-xs text-on-surface-variant space-y-2 leading-relaxed">
-<p><span class="text-primary font-bold">Problem</span> — Route complaints to the right department automatically.</p>
-<p><span class="text-primary font-bold">System design</span> — TF-IDF + classifier (Flask); JWT RBAC; multi-language UI.</p>
-<p><span class="text-primary font-bold">Result</span> — ~74% department accuracy on held-out set; demo + repo.</p>
+<div class="p-6 flex-grow space-y-3">
+<h3 class="text-lg font-bold">Customer Risk Prediction Model</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">2,000+ customer records analyzed with KNN and logistic regression (AUC 0.82); visualizations for non-technical stakeholders.</p>
+<div class="flex flex-wrap gap-2">
+<span class="text-[10px] font-bold text-outline">KNN</span>
+<span class="text-[10px] font-bold text-outline">LOGISTIC REG</span>
+<span class="text-[10px] font-bold text-outline">AUC 0.82</span>
 </div>
-<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-wider mt-3 mb-1">Stack</p>
+</div>
+</div>
+<div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
+<div class="h-40 bg-gradient-to-br from-secondary/20 to-primary/20 relative">
+<div class="absolute bottom-4 left-4">
+<span class="text-[10px] px-2 py-1 rounded-md bg-secondary/20 text-secondary font-bold backdrop-blur-md">PUBLIC HEALTH</span>
+</div>
+</div>
+<div class="p-6 flex-grow space-y-3">
+<h3 class="text-lg font-bold">NHANES Health Data Analysis</h3>
+<p class="text-xs text-on-surface-variant leading-relaxed">Integrated 10K+ survey records across domains; custom statistical models for program evaluation insights.</p>
 <div class="flex flex-wrap gap-2">
 <span class="text-[10px] font-bold text-outline">PYTHON</span>
-<span class="text-[10px] font-bold text-outline">FLASK</span>
-<span class="text-[10px] font-bold text-outline">SKLEARN</span>
+<span class="text-[10px] font-bold text-outline">STATS</span>
+<span class="text-[10px] font-bold text-outline">10K+ ROWS</span>
 </div>
-<details class="group/details mt-4">
-<summary class="text-xs font-bold text-primary cursor-pointer list-none flex items-center gap-1 [&::-webkit-details-marker]:hidden">Engineering depth</summary>
-<div class="mt-3 pt-3 border-t border-outline-variant/20 space-y-2 text-xs text-on-surface-variant">
-<p><strong>Metrics:</strong> ~74% department accuracy on project test split—methodology in repo.</p>
-<p><strong>What I'd improve:</strong> Active learning for low-support departments, monitoring for label drift.</p>
-</div>
-</details>
-</div>
-<div class="p-6 pt-0 flex flex-col sm:flex-row gap-3 sm:gap-4">
-<a class="w-full sm:flex-1 flex flex-col items-center justify-center gap-0.5 py-2.5 sm:py-2 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="https://santhakumarramesh.github.io/smart-grievance-system/docs/" target="_blank" rel="noopener noreferrer">Live<span class="text-[9px] font-normal text-on-surface-variant/70">Hosted app</span></a>
-<a class="w-full sm:flex-1 flex flex-col items-center justify-center gap-0.5 py-2.5 sm:py-2 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="https://github.com/Santhakumarramesh/smart-grievance-system" target="_blank" rel="noopener noreferrer">GitHub<span class="text-[9px] font-normal text-on-surface-variant/70">Source</span></a>
 </div>
 </div>
 </div>
 </section>
-<!-- CTA Section -->
+<!-- Certifications -->
+<section class="bg-surface-container-low border-y border-outline-variant/10 py-20 scroll-mt-24" id="certifications">
+<div class="max-w-7xl mx-auto px-4 sm:px-6">
+<h2 class="text-3xl font-headline font-bold mb-10 text-center">Certifications</h2>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto">
+<div class="rounded-xl border border-outline-variant/20 bg-surface-container p-5 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary shrink-0">verified</span>
+<div>
+<p class="font-bold text-on-surface text-sm">Google Data Analytics Professional</p>
+<p class="text-xs text-on-surface-variant mt-1">2024</p>
+</div>
+</div>
+<div class="rounded-xl border border-outline-variant/20 bg-surface-container p-5 flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary shrink-0">verified</span>
+<div>
+<p class="font-bold text-on-surface text-sm">IBM Data Science Specialization</p>
+<p class="text-xs text-on-surface-variant mt-1">2024</p>
+</div>
+</div>
+<div class="rounded-xl border border-outline-variant/20 bg-surface-container p-5 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary shrink-0">verified</span>
+<div>
+<p class="font-bold text-on-surface text-sm">SQL for Data Analysis &amp; BI</p>
+<p class="text-xs text-on-surface-variant mt-1">2024</p>
+</div>
+</div>
+<div class="rounded-xl border border-outline-variant/20 bg-surface-container p-5 flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary shrink-0">verified</span>
+<div>
+<p class="font-bold text-on-surface text-sm">Tableau Desktop for Data Visualization</p>
+<p class="text-xs text-on-surface-variant mt-1">2025</p>
+</div>
+</div>
+<div class="rounded-xl border border-outline-variant/20 bg-surface-container p-5 flex items-start gap-3">
+<span class="material-symbols-outlined text-primary shrink-0">verified</span>
+<div>
+<p class="font-bold text-on-surface text-sm">Python for Data Science &amp; Machine Learning</p>
+<p class="text-xs text-on-surface-variant mt-1">2023</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact -->
 <section class="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-24 scroll-mt-24" id="contact">
 <div class="bg-gradient-to-br from-surface-container to-surface-container-high rounded-2xl p-8 sm:p-12 text-center border border-outline-variant/10 relative overflow-hidden">
 <div class="relative z-10">
-<h2 class="text-3xl sm:text-4xl font-headline font-bold mb-6">Open to AI/ML engineering roles</h2>
-<p class="text-base sm:text-lg text-on-surface-variant mb-10 max-w-xl mx-auto leading-relaxed">
-                        NLP, RAG, and production ML — full-time or internship. STEM OPT authorized.
+<h2 class="text-3xl sm:text-4xl font-headline font-bold mb-6">Open to Data Analyst roles</h2>
+<p class="text-base sm:text-lg text-on-surface-variant mb-4 max-w-xl mx-auto leading-relaxed">
+                        SQL, Python, Power BI, and predictive analytics — full-time. STEM OPT authorized.
+                    </p>
+<p class="text-sm text-on-surface-variant mb-10">
+<a class="text-primary hover:underline" href="mailto:santhar1500@gmail.com">santhar1500@gmail.com</a>
+                        · +1 716-426-4451 · Mount Pleasant, MI
                     </p>
 <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 max-w-md sm:max-w-none mx-auto">
-<a class="bg-primary text-on-primary font-bold px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl hover:shadow-[0_0_20px_rgba(173,198,255,0.3)] transition-all min-h-[44px] inline-flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="mailto:santhakumar0527@gmail.com?subject=AI%2FML%20role%20inquiry">
+<a class="bg-primary text-on-primary font-bold px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl hover:shadow-[0_0_20px_rgba(173,198,255,0.3)] transition-all min-h-[44px] inline-flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="mailto:santhar1500@gmail.com?subject=Data%20Analyst%20role%20inquiry">
                             Email me
                         </a>
-<a class="inline-flex items-center justify-center bg-surface-container-highest text-on-surface border border-outline-variant/20 font-bold px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl hover:bg-surface-bright transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="Santhakumar_Ramesh_Resume_AIMLEngineer.pdf" download="Santhakumar_Ramesh_Resume_AIMLEngineer.pdf">Download Full Resume</a>
+<a class="inline-flex items-center justify-center bg-surface-container-highest text-on-surface border border-outline-variant/20 font-bold px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl hover:bg-surface-bright transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="Santhakumar_Ramesh_Resume_DataAnalyst.pdf" download="Santhakumar_Ramesh_Resume_DataAnalyst.pdf">Download Resume</a>
 </div>
 </div>
-<!-- Background decoration -->
 <div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 bg-primary/5 blur-[80px] rounded-full"></div>
 <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-64 h-64 bg-secondary/5 blur-[80px] rounded-full"></div>
 </div>
 </section>
 </main>
-<!-- Footer -->
 <footer class="bg-slate-950 border-t border-white/5 py-10 sm:py-12 px-4 sm:px-6">
 <div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto font-['Inter'] text-sm tracking-wide">
 <div class="flex flex-col items-center md:items-start gap-2">
 <span class="font-['Space_Grotesk'] font-bold text-slate-200 text-lg">Santhakumar Ramesh</span>
-<div class="text-slate-500 text-center md:text-left" id="site-footer-copy">
+<div class="text-slate-500 text-center md:text-left">
 <p class="font-semibold text-slate-300 tracking-wide">© <time datetime="2026">2026</time> Santhakumar Ramesh</p>
-<p class="text-xs mt-1.5 text-slate-500">Portfolio · March 2026</p>
+<p class="text-xs mt-1.5 text-slate-500">Data Analyst Portfolio · September 2026</p>
 </div>
 </div>
 <div class="flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-2">
-<a class="text-slate-500 hover:text-blue-300 hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-300 rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="https://github.com/Santhakumarramesh" target="_blank" rel="noopener noreferrer">GitHub</a>
-<a class="text-slate-500 hover:text-blue-300 hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-300 rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="https://www.linkedin.com/in/santhakumar-ramesh" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<a class="text-slate-500 hover:text-blue-300 hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-300 rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="mailto:santhakumar0527@gmail.com?subject=AI%2FML%20role%20inquiry">Email</a>
+<a class="text-slate-500 hover:text-blue-300 hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-300" href="https://github.com/Santhakumarramesh" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a class="text-slate-500 hover:text-blue-300 hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-300" href="https://www.linkedin.com/in/santhakumar-ramesh" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="text-slate-500 hover:text-blue-300 hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-300" href="mailto:santhar1500@gmail.com?subject=Data%20Analyst%20role%20inquiry">Email</a>
 </div>
 </div>
 </footer>
