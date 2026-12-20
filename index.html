@@ -1,596 +1,613 @@
 <!DOCTYPE html>
-
-<html class="dark" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta name="theme-color" content="#0b0e14"/>
-<meta name="portfolio-revision" content="2026-09-data-analyst"/>
-<meta property="og:title" content="Santhakumar Ramesh | Data Analyst"/>
-<meta property="og:description" content="SQL, Python, Power BI, and predictive analytics — research projects and dashboards."/>
-<title>Santhakumar Ramesh | Data Analyst Portfolio</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "surface-bright": "#363940",
-                        "surface": "#10131a",
-                        "on-secondary-container": "#c4abff",
-                        "outline": "#8c909f",
-                        "surface-tint": "#adc6ff",
-                        "background": "#10131a",
-                        "surface-container-highest": "#32353c",
-                        "on-primary-fixed-variant": "#004395",
-                        "on-secondary-fixed-variant": "#5516be",
-                        "secondary-fixed-dim": "#d0bcff",
-                        "surface-container-high": "#272a31",
-                        "surface-variant": "#32353c",
-                        "primary-fixed": "#d8e2ff",
-                        "error-container": "#93000a",
-                        "on-error": "#690005",
-                        "on-surface": "#e1e2eb",
-                        "inverse-surface": "#e1e2eb",
-                        "on-tertiary": "#2c3136",
-                        "surface-container-lowest": "#0b0e14",
-                        "outline-variant": "#424754",
-                        "on-error-container": "#ffdad6",
-                        "secondary-fixed": "#e9ddff",
-                        "primary-container": "#4d8eff",
-                        "on-primary-container": "#00285d",
-                        "on-surface-variant": "#c2c6d6",
-                        "tertiary": "#c3c7cd",
-                        "tertiary-container": "#8d9197",
-                        "on-tertiary-fixed": "#171c20",
-                        "on-primary": "#002e6a",
-                        "tertiary-fixed": "#dfe3e9",
-                        "surface-container": "#1d2026",
-                        "primary-fixed-dim": "#adc6ff",
-                        "tertiary-fixed-dim": "#c3c7cd",
-                        "on-primary-fixed": "#001a42",
-                        "on-secondary-fixed": "#23005c",
-                        "inverse-primary": "#005ac2",
-                        "primary": "#adc6ff",
-                        "surface-dim": "#10131a",
-                        "on-background": "#e1e2eb",
-                        "surface-container-low": "#191c22",
-                        "inverse-on-surface": "#2e3037",
-                        "secondary-container": "#571bc1",
-                        "on-tertiary-container": "#252a2f",
-                        "secondary": "#d0bcff",
-                        "on-secondary": "#3c0091",
-                        "error": "#ffb4ab",
-                        "on-tertiary-fixed-variant": "#43474c"
-                    },
-                    fontFamily: {
-                        "headline": ["Space Grotesk"],
-                        "body": ["Inter"],
-                        "label": ["Inter"]
-                    },
-                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
-                },
-            },
-        }
-    </script>
-<style>
-        html { scroll-padding-top: 8rem; }
-        @media (min-width: 768px) {
-            html { scroll-padding-top: 6rem; }
-        }
-        .skip-link {
-            position: absolute;
-            left: -9999px;
-            top: 0;
-            z-index: 100;
-            padding: 0.75rem 1rem;
-            background: #4d8eff;
-            color: #00285d;
-            font-weight: 700;
-            border-radius: 0.5rem;
-            font-size: 0.875rem;
-        }
-        .skip-link:focus {
-            left: 1rem;
-            top: 1rem;
-            outline: 2px solid #adc6ff;
-            outline-offset: 2px;
-        }
-        body { font-family: 'Inter', sans-serif; background-color: #0b0e14; color: #e1e2eb; }
-        .font-headline { font-family: 'Space Grotesk', sans-serif; }
-        .glass-card {
-            background: rgba(29, 32, 38, 0.4);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-        }
-        .gradient-bg {
-            background: linear-gradient(135deg, #4d8eff 0%, #571bc1 100%);
-        }
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-    </style>
-<style>
-    body { min-height: max(884px, 100dvh); }
-    @keyframes gradient-x {
-      0%, 100% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-    }
-    .animate-gradient-x {
-      background-size: 200% 200%;
-      animation: gradient-x 6s ease infinite;
-    }
-    .avatar-glow {
-      position: absolute;
-      inset: -4px;
-      border-radius: 50%;
-      background: linear-gradient(90deg, #4d8eff, #d0bcff, #571bc1, #4d8eff);
-      background-size: 300% auto;
-      animation: gradient-x 4s linear infinite;
-      z-index: -1;
-      filter: blur(8px);
-    }
-    .avatar-glow-inner {
-      position: absolute;
-      inset: -2px;
-      border-radius: 50%;
-      background: linear-gradient(90deg, #4d8eff, #d0bcff, #4d8eff);
-      background-size: 200% auto;
-      animation: gradient-x 4s linear infinite;
-      z-index: -1;
-    }
-  </style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F8FAFC">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B1120">
+<title>Santhakumar Ramesh | Data Scientist, Healthcare AI and Biomedical Research</title>
+<meta name="description" content="Santhakumar Ramesh is a data scientist specialising in healthcare AI and biomedical research: interpretable machine learning on clinical, public health, motion-capture and genomic data.">
+<meta name="author" content="Santhakumar Ramesh">
+<link rel="canonical" href="https://santhakumarramesh.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Santhakumar Ramesh">
+<meta property="og:title" content="Santhakumar Ramesh | Data Scientist, Healthcare AI and Biomedical Research">
+<meta property="og:description" content="Interpretable models on clinical, public health, motion-capture and genomic data, with an interactive research lab.">
+<meta property="og:url" content="https://santhakumarramesh.github.io/">
+<meta property="og:image" content="https://santhakumarramesh.github.io/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Santhakumar Ramesh, data scientist in healthcare AI and biomedical research">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Santhakumar Ramesh | Data Scientist, Healthcare AI and Biomedical Research">
+<meta name="twitter:description" content="Interpretable models on clinical, public health, motion-capture and genomic data, with an interactive research lab.">
+<meta name="twitter:image" content="https://santhakumarramesh.github.io/assets/img/og-image.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/theme.js"></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ProfilePage",
+ "mainEntity": {
+  "@type": "Person",
+  "name": "Santhakumar Ramesh",
+  "url": "https://santhakumarramesh.github.io/",
+  "image": "https://santhakumarramesh.github.io/assets/img/profile.jpg",
+  "jobTitle": "Data Scientist",
+  "description": "Data scientist specialising in healthcare AI and biomedical research, with research interests in computational neuroscience, EEG and brain-computer interfaces.",
+  "worksFor": {
+   "@type": "CollegeOrUniversity",
+   "name": "Central Michigan University"
+  },
+  "alumniOf": [
+   {
+    "@type": "CollegeOrUniversity",
+    "name": "University at Buffalo"
+   },
+   {
+    "@type": "CollegeOrUniversity",
+    "name": "Rajalakshmi Engineering College"
+   }
+  ],
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Mount Pleasant",
+   "addressRegion": "MI",
+   "addressCountry": "US"
+  },
+  "email": "mailto:santhar1500@gmail.com",
+  "sameAs": [
+   "https://github.com/Santhakumarramesh",
+   "https://www.linkedin.com/in/ramesh-santhakumar"
+  ],
+  "knowsAbout": [
+   "Healthcare data science",
+   "Machine learning",
+   "Biomedical research",
+   "SHAP explainability",
+   "Gait analysis",
+   "Epidemiology",
+   "Population genomics",
+   "Computational neuroscience",
+   "Electroencephalography",
+   "Brain-computer interfaces"
+  ]
+ }
+}
+</script>
 </head>
-<body class="selection:bg-primary-container selection:text-on-primary-container" data-site-year="2026">
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="fixed top-0 w-full z-50 bg-slate-950/80 backdrop-blur-xl border-b border-white/10 shadow-2xl shadow-blue-500/10">
-<div class="flex flex-wrap gap-y-3 gap-x-4 justify-between items-center px-4 sm:px-6 py-3 sm:py-4 max-w-7xl mx-auto">
-<a class="flex items-center gap-2 min-w-0 rounded-lg focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="/" aria-label="Santhakumar Ramesh — home">
-<span class="material-symbols-outlined text-blue-400 shrink-0" aria-hidden="true">analytics</span>
-</a>
-<nav class="hidden md:flex gap-8 items-center text-sm font-medium" aria-label="Primary">
-<a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#impact">Impact</a>
-<a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#skills">Skills</a>
-<a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#projects">Projects</a>
-<a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#experience">Experience</a>
-<a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#certifications">Certifications</a>
-<a class="text-slate-400 hover:text-white transition-colors rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#about">About</a>
-</nav>
-<details class="md:hidden relative z-[60]">
-<summary class="list-none cursor-pointer flex items-center gap-1.5 text-slate-300 text-sm font-medium py-2 px-3 rounded-xl border border-white/15 hover:bg-white/5 [&::-webkit-details-marker]:hidden">
-<span class="material-symbols-outlined text-xl" aria-hidden="true">menu</span>
-                Menu
-            </summary>
-<div class="absolute right-0 top-full mt-2 w-52 py-2 rounded-xl bg-slate-950/95 backdrop-blur-xl border border-white/10 shadow-xl flex flex-col" role="navigation" aria-label="Sections">
-<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white" href="#impact">Impact</a>
-<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white" href="#skills">Skills</a>
-<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white" href="#projects">Projects</a>
-<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white" href="#experience">Experience</a>
-<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white" href="#certifications">Certifications</a>
-<a class="px-4 py-2.5 text-sm text-slate-300 hover:bg-white/10 hover:text-white" href="#about">About</a>
-</div>
-</details>
-<a class="inline-flex items-center justify-center shrink-0 bg-primary-container text-on-primary-container px-3 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-bold active:scale-95 transition-transform duration-200 min-h-[40px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="Santhakumar_Ramesh_Resume_DataAnalyst.pdf" download="Santhakumar_Ramesh_Resume_DataAnalyst.pdf">Download Resume</a>
-</div>
-</header>
-<main class="pt-32 md:pt-24" id="main-content" tabindex="-1">
-<!-- Hero -->
-<section class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 md:py-32 grid md:grid-cols-12 gap-8 md:gap-12 items-center">
-<div class="md:col-span-7 space-y-8">
-<div class="flex flex-wrap items-center gap-4 sm:gap-6">
-<div class="relative inline-block w-20 h-20 sm:w-28 sm:h-28 shrink-0">
-  <div class="avatar-glow"></div>
-  <div class="avatar-glow-inner"></div>
-  <img alt="Santhakumar Ramesh — professional headshot" class="relative w-full h-full rounded-full object-cover object-[center_15%] ring-1 ring-outline-variant/50 border border-white/10 shadow-md z-10" decoding="async" height="112" loading="eager" src="profile.png" width="112"/>
-</div>
-<div class="min-w-0">
-<p class="text-2xl sm:text-3xl font-bold text-on-surface tracking-tight">Santhakumar Ramesh</p>
-<p class="text-lg sm:text-xl font-bold bg-gradient-to-r from-blue-400 to-violet-400 bg-clip-text text-transparent font-['Space_Grotesk'] tracking-tight mt-1">Data Analyst · MS Data Science (UB)</p>
-<p class="text-sm text-on-surface-variant mt-1">Mount Pleasant, MI · STEM OPT authorized</p>
-</div>
-</div>
-<h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-headline font-bold leading-tight bg-gradient-to-r from-[#adc6ff] via-[#d0bcff] to-[#adc6ff] animate-gradient-x bg-clip-text text-transparent pb-2">Turning complex datasets into clear, actionable insights</h1>
-<p class="text-lg md:text-xl text-on-surface-variant max-w-2xl leading-relaxed">SQL, Python, Power BI, and Tableau — from exploratory analysis and predictive modeling to dashboards that help stakeholders decide with confidence.</p>
-<div class="flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 pt-4">
-<a class="gradient-bg text-white px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl font-bold flex items-center justify-center gap-2 hover:-translate-y-1 hover:shadow-lg hover:shadow-primary/30 transition-all w-full sm:w-auto min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="#projects">View Projects <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span></a>
-<a class="bg-surface-container-highest text-on-surface px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl font-bold border border-outline-variant/20 hover:bg-surface-bright hover:-translate-y-1 hover:shadow-lg transition-all w-full sm:w-auto text-center min-h-[44px] inline-flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="#contact">Contact Me</a>
-</div>
-</div>
-<div class="md:col-span-5 relative mt-8 md:mt-0">
-<div class="grid grid-cols-2 gap-4 relative z-10">
-  <div class="glass-card rounded-xl p-5 border border-primary/20 hover:border-primary/50 hover:-translate-y-1 transition-all shadow-xl flex flex-col justify-center">
-    <span class="material-symbols-outlined text-primary text-3xl mb-2">school</span>
-    <h4 class="text-2xl font-bold text-white">MS Degree</h4>
-    <p class="text-[10px] uppercase tracking-widest text-primary font-bold mt-1">Data Science · UB</p>
-  </div>
-  <div class="glass-card rounded-xl p-5 border border-secondary/20 hover:border-secondary/50 hover:-translate-y-1 transition-all shadow-xl flex flex-col justify-center">
-    <span class="material-symbols-outlined text-secondary text-3xl mb-2">database</span>
-    <h4 class="text-2xl font-bold text-white">10K+</h4>
-    <p class="text-[10px] uppercase tracking-widest text-secondary font-bold mt-1">Records Analyzed</p>
-  </div>
-  <div class="glass-card rounded-xl p-5 border border-secondary/20 hover:border-secondary/50 hover:-translate-y-1 transition-all shadow-xl flex flex-col justify-center">
-    <span class="material-symbols-outlined text-secondary text-3xl mb-2">query_stats</span>
-    <h4 class="text-xl font-bold text-white">85%+</h4>
-    <p class="text-[10px] uppercase tracking-widest text-secondary font-bold mt-1">Model Accuracy</p>
-  </div>
-  <div class="glass-card rounded-xl p-5 border border-primary/20 hover:border-primary/50 hover:-translate-y-1 transition-all shadow-xl flex flex-col justify-center bg-primary/5">
-    <div class="flex items-center gap-2 mb-2">
-      <span class="relative flex h-3 w-3">
-        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-        <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
-      </span>
-      <span class="text-xs font-bold text-green-400 uppercase tracking-wider">Available</span>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="me" href="#top">Santhakumar Ramesh</a>
+    <nav id="nav" aria-label="Sections">
+      <a href="#featured">Featured</a>
+      <a href="#lab">Research lab</a>
+      <a class="extra" href="#map">Research map</a>
+      <a href="#research">Projects</a>
+      <a href="#interests">Interests</a>
+      <a href="#experience">Experience</a>
+      <a class="extra" href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-resume" href="Santhakumar_Ramesh_Resume_DataScientist.pdf" download>Download résumé</a>
+    </nav>
+    <div class="theme needs-js" role="radiogroup" aria-label="Colour theme">
+      <button type="button" role="radio" value="light" aria-checked="false">Light</button>
+      <button type="button" role="radio" value="dark" aria-checked="false">Dark</button>
+      <button type="button" role="radio" value="system" aria-checked="true">System</button>
     </div>
-    <h4 class="text-sm font-bold text-white">Full-Time</h4>
-    <p class="text-[10px] uppercase tracking-widest text-primary font-bold mt-1">Data Analyst</p>
+    <button type="button" class="menu" id="menubtn" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg><span>Menu</span>
+    </button>
+    <a class="btn" href="Santhakumar_Ramesh_Resume_DataScientist.pdf" download>Download résumé</a>
   </div>
-</div>
-<div class="absolute -top-10 -right-10 w-64 h-64 bg-primary/30 blur-[120px] rounded-full"></div>
-<div class="absolute -bottom-10 -left-10 w-64 h-64 bg-secondary/30 blur-[120px] rounded-full"></div>
-</div>
-</section>
-<!-- Proof strip -->
-<section class="bg-surface-container-lowest border-y border-outline-variant/10">
-<div class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
-<div class="grid md:grid-cols-3 gap-6">
-<div class="rounded-xl border border-primary/20 bg-surface-container/60 p-6">
-<span class="material-symbols-outlined text-primary text-3xl mb-3">insights</span>
-<h3 class="font-headline font-bold text-lg text-on-surface mb-2">Predictive analytics</h3>
-<p class="text-sm text-on-surface-variant">Random Forest, XGBoost, and gradient boosting with cross-validation, SHAP explainability, and AUC/ROC evaluation.</p>
-</div>
-<div class="rounded-xl border border-outline-variant/20 bg-surface-container/60 p-6">
-<span class="material-symbols-outlined text-secondary text-3xl mb-3">dashboard</span>
-<h3 class="font-headline font-bold text-lg text-on-surface mb-2">BI &amp; visualization</h3>
-<p class="text-sm text-on-surface-variant">Power BI and Tableau dashboards plus matplotlib/seaborn — KPIs stakeholders can explore without SQL.</p>
-</div>
-<div class="rounded-xl border border-outline-variant/20 bg-surface-container/60 p-6">
-<span class="material-symbols-outlined text-primary text-3xl mb-3">science</span>
-<h3 class="font-headline font-bold text-lg text-on-surface mb-2">Public health research</h3>
-<p class="text-sm text-on-surface-variant">NHANES, TBIMS, and clinical datasets — survey-weighted analysis, covariate adjustment, and reproducible pipelines.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Selected Impact -->
-<section class="max-w-7xl mx-auto px-4 sm:px-6 py-16 scroll-mt-24" id="impact">
-<h2 class="text-2xl md:text-3xl font-headline font-bold mb-8 text-center md:text-left">Selected Impact</h2>
-<div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-sm">
-<div class="flex gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant/10"><span class="text-primary font-bold">1</span><p class="text-on-surface-variant">Analyzed 10,000+ records with SQL and Python to uncover trends supporting data-driven decisions.</p></div>
-<div class="flex gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant/10"><span class="text-primary font-bold">2</span><p class="text-on-surface-variant">Built predictive models (Random Forest, XGBoost) achieving 85%+ accuracy for strategic forecasting.</p></div>
-<div class="flex gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant/10"><span class="text-primary font-bold">3</span><p class="text-on-surface-variant">Automated ETL and reporting workflows, reducing manual analysis time by ~30%.</p></div>
-<div class="flex gap-3 p-4 rounded-lg bg-surface-container border border-outline-variant/10"><span class="text-primary font-bold">4</span><p class="text-on-surface-variant">Communicated complex findings to non-technical stakeholders through dashboards and data storytelling.</p></div>
-</div>
-</section>
-<!-- About -->
-<section class="max-w-7xl mx-auto px-4 sm:px-6 py-24 scroll-mt-24" id="about">
-<div class="flex flex-col md:flex-row gap-16 items-start">
-<div class="md:w-1/3 sticky top-32">
-<h2 class="text-4xl font-headline font-bold mb-4">About</h2>
-<div class="w-12 h-1 bg-primary rounded-full"></div>
-</div>
-<div class="md:w-2/3 space-y-8">
-<p class="text-2xl text-on-surface leading-relaxed">Data Analyst passionate about uncovering insights from large datasets to solve practical business problems.</p>
-<p class="text-lg text-on-surface-variant leading-relaxed">Experienced in SQL, Python, and data visualization with a strong foundation in statistics and creative problem-solving. Comfortable working with datasets beyond Excel's limits, automating processes to improve efficiency, and collaborating cross-functionally with researchers and program managers.</p>
-</div>
-</div>
-</section>
-<!-- Skills -->
-<section class="max-w-7xl mx-auto px-4 sm:px-6 py-24 scroll-mt-24" id="skills">
-<h2 class="text-3xl font-headline font-bold mb-12 flex flex-wrap items-baseline gap-x-4 gap-y-2">
-<span>Core Competencies</span><span class="text-sm font-normal text-outline-variant font-body shrink-0">Skills Matrix</span>
-</h2>
-<div class="grid md:grid-cols-3 gap-6">
-<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
-<span class="material-symbols-outlined text-primary mb-4 block group-hover:scale-110 transition-transform">database</span>
-<h3 class="text-xl font-bold mb-3">SQL &amp; Data Tools</h3>
-<p class="text-sm text-on-surface-variant mb-4">Complex queries, joins, optimization, and ETL across PostgreSQL and large-scale datasets.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">PostgreSQL</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">SQL</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">ETL</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Excel Advanced</span>
-</div>
-</div>
-<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
-<span class="material-symbols-outlined text-secondary mb-4 block group-hover:scale-110 transition-transform">code</span>
-<h3 class="text-xl font-bold mb-3">Python &amp; R</h3>
-<p class="text-sm text-on-surface-variant mb-4">pandas, NumPy, scikit-learn, statsmodels for analysis, modeling, and workflow automation.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">pandas</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">NumPy</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">scikit-learn</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">R</span>
-</div>
-</div>
-<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
-<span class="material-symbols-outlined text-primary mb-4 block group-hover:scale-110 transition-transform">bar_chart</span>
-<h3 class="text-xl font-bold mb-3">Data Visualization &amp; BI</h3>
-<p class="text-sm text-on-surface-variant mb-4">Interactive dashboards and data storytelling for technical and non-technical audiences.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Power BI</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Tableau</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">matplotlib</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">seaborn</span>
-</div>
-</div>
-<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
-<span class="material-symbols-outlined text-secondary mb-4 block group-hover:scale-110 transition-transform">analytics</span>
-<h3 class="text-xl font-bold mb-3">Statistical Analysis</h3>
-<p class="text-sm text-on-surface-variant mb-4">Descriptive and inferential statistics, hypothesis testing, regression, and covariate adjustment.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Hypothesis Testing</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Regression</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">EDA</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Cross-Validation</span>
-</div>
-</div>
-<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
-<span class="material-symbols-outlined text-primary mb-4 block group-hover:scale-110 transition-transform">model_training</span>
-<h3 class="text-xl font-bold mb-3">Predictive Modeling</h3>
-<p class="text-sm text-on-surface-variant mb-4">Classification and forecasting with interpretable models and feature importance analysis.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Random Forest</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">XGBoost</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">Logistic Regression</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-primary">SHAP</span>
-</div>
-</div>
-<div class="bg-surface-container rounded-xl p-6 border border-outline-variant/5 hover:bg-surface-container-high transition-all group">
-<span class="material-symbols-outlined text-secondary mb-4 block group-hover:scale-110 transition-transform">health_and_safety</span>
-<h3 class="text-xl font-bold mb-3">Healthcare &amp; Research Data</h3>
-<p class="text-sm text-on-surface-variant mb-4">NHANES, TBIMS, clinical and public health datasets with survey design awareness.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">NHANES</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">TBIMS</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Epidemiology</span>
-<span class="text-[10px] px-2 py-1 rounded-md bg-surface-container-highest text-secondary">Git</span>
-</div>
-</div>
-</div>
-</section>
-<!-- Experience -->
-<section class="bg-surface-container-low py-24 scroll-mt-24" id="experience">
-<div class="max-w-7xl mx-auto px-4 sm:px-6">
-<div class="max-w-3xl">
-<h2 class="text-3xl font-headline font-bold mb-12">Experience &amp; Education</h2>
-<div class="space-y-10">
-<article class="rounded-xl border border-outline-variant/20 bg-surface-container/40 p-6 md:p-8">
-<header class="mb-4 pb-4 border-b border-outline-variant/15">
-<h3 class="text-xl font-bold text-on-surface">University at Buffalo — School of Public Health</h3>
-<p class="text-primary font-medium mt-1">Research Data Analyst</p>
-<p class="text-sm text-on-surface-variant mt-2">Buffalo, NY · Aug 2025 – July 2026</p>
 </header>
-<ul class="space-y-2.5 text-on-surface-variant text-sm list-disc list-outside pl-5">
-<li>Analyze 10,000+ records using SQL and Python to uncover trends supporting data-driven decisions and program optimization.</li>
-<li>Build predictive models (Random Forest, XGBoost) achieving 85%+ accuracy to identify key drivers and forecast outcomes.</li>
-<li>Automate data processing workflows, reducing manual analysis time by ~30% across research programs.</li>
-<li>Create Power BI, Tableau, and Python visualizations; collaborate with epidemiologists and program managers on actionable insights.</li>
-</ul>
-<p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-wider mt-4 mb-2">Tech</p>
-<div class="flex flex-wrap gap-2 text-[10px]">
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">SQL</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Python</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Power BI</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">Tableau</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">XGBoost</span>
-<span class="px-2 py-1 rounded-md bg-surface-container-highest text-primary">pandas</span>
+
+<main id="main">
+
+<!-- ===================== Hero ===================== -->
+<div class="wrap hero" id="top">
+  <div>
+    <p class="name">Santhakumar Ramesh</p>
+    <p class="role">Data Scientist, Central Michigan University</p>
+    <h1>Data science for healthcare AI and biomedical research.</h1>
+    <p class="lede">I build interpretable machine-learning and statistical models on clinical, public health, motion-capture and genomic data. My research interests are computational neuroscience, EEG and brain–computer interfaces.</p>
+    <div class="acts">
+      <a class="btn" href="#featured">See featured research</a>
+      <a class="btn ghost" href="#lab">Open the research lab</a>
+    </div>
+    <ul class="links" aria-label="Profiles and contact">
+      <li><a href="https://github.com/Santhakumarramesh" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/ramesh-santhakumar" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="mailto:santhar1500@gmail.com">Email</a></li>
+      <li><a href="Santhakumar_Ramesh_Resume_DataScientist.pdf" download>Résumé (PDF)</a></li>
+    </ul>
+  </div>
+  <figure class="portrait">
+    <img src="assets/img/profile.jpg" width="640" height="800" alt="Portrait of Santhakumar Ramesh" fetchpriority="high" decoding="async">
+    <div class="signals">
+      <svg viewBox="0 0 400 132" role="img" aria-label="Two illustrative signals: a simulated EEG rhythm and a schematic knee angle over three strides">
+        <text x="8" y="12">Simulated EEG rhythm</text>
+        <path class="k-i f-n" stroke-width="1.6" stroke-linejoin="round" d="M8.0 35.4L9.2 30.7L10.4 27.3L11.6 24.9L12.8 23.3L14.0 22.9L15.2 24.5L16.4 28.7L17.6 35.2L18.8 42.9L20.0 49.9L21.2 54.5L22.4 55.7L23.6 53.8L24.8 50.0L26.0 45.7L27.2 41.7L28.4 38.2L29.6 35.1L30.8 32.2L32.0 30.0L33.2 29.4L34.4 31.4L35.6 36.1L36.8 42.8L38.0 49.6L39.2 54.6L40.4 56.6L41.6 55.4L42.8 51.9L44.0 47.2L45.2 42.3L46.4 37.5L47.6 32.7L48.8 27.9L50.0 23.4L51.2 20.5L52.4 20.4L53.6 23.7L54.8 29.9L56.0 37.7L57.2 44.9L58.4 50.1L59.6 52.6L60.8 52.8L62.0 51.5L63.2 49.6L64.4 47.2L65.6 44.1L66.8 40.1L68.0 35.4L69.2 31.2L70.4 28.9L71.6 29.6L72.8 33.4L74.0 39.1L75.2 45.0L76.4 49.6L77.6 52.0L78.8 52.2L80.0 51.1L81.2 49.3L82.4 47.0L83.6 43.8L84.8 39.4L86.0 33.8L87.2 28.0L88.4 23.7L89.6 22.0L90.8 23.6L92.0 28.0L93.2 33.6L94.4 38.9L95.6 42.8L96.8 45.3L98.0 46.9L99.2 48.2L100.4 49.1L101.6 49.3L102.8 47.8L104.0 44.6L105.2 40.2L106.4 35.9L107.6 33.2L108.8 33.1L110.0 35.4L111.2 38.9L112.4 42.4L113.6 44.8L114.8 45.9L116.0 46.3L117.2 46.7L118.4 47.1L119.6 47.2L120.8 46.0L122.0 42.9L123.2 38.3L124.4 33.3L125.6 29.3L126.8 27.6L128.0 28.3L129.2 30.6L130.4 33.4L131.6 35.7L132.8 37.2L134.0 38.5L135.2 40.2L136.4 42.5L137.6 45.2L138.8 47.0L140.0 47.1L141.2 45.4L142.4 42.5L143.6 39.7L144.8 38.3L146.0 38.7L147.2 40.3L148.4 42.0L149.6 43.0L150.8 42.9L152.0 42.3L153.2 42.1L154.4 42.7L155.6 44.0L156.8 45.0L158.0 44.7L159.2 42.7L160.4 39.4L161.6 35.9L162.8 33.5L164.0 32.8L165.2 33.6L166.4 34.8L167.6 35.5L168.8 35.4L170.0 34.9L171.2 35.0L172.4 36.2L173.6 38.7L174.8 41.6L176.0 43.7L177.2 44.2L178.4 43.2L179.6 41.7L180.8 40.6L182.0 40.9L183.2 42.2L184.4 43.8L185.6 44.6L186.8 44.2L188.0 42.8L189.2 41.5L190.4 41.1L191.6 42.0L192.8 43.4L194.0 44.4L195.2 43.9L196.4 41.9L197.6 39.1L198.8 36.6L200.0 35.4L201.2 35.5L202.4 36.2L203.6 36.6L204.8 36.0L206.0 34.7L207.2 33.5L208.4 33.6L209.6 35.2L210.8 38.0L212.0 40.9L213.2 42.6L214.4 42.8L215.6 41.9L216.8 40.9L218.0 40.8L219.2 41.7L220.4 43.1L221.6 44.0L222.8 43.8L224.0 42.5L225.2 40.9L226.4 40.2L227.6 40.9L228.8 42.8L230.0 44.9L231.2 46.1L232.4 45.6L233.6 43.6L234.8 41.1L236.0 39.0L237.2 37.9L238.4 37.5L239.6 37.0L240.8 35.6L242.0 33.4L243.2 31.2L244.4 30.1L245.6 31.0L246.8 33.8L248.0 37.7L249.2 41.2L250.4 43.3L251.6 44.0L252.8 43.6L254.0 43.3L255.2 43.5L256.4 44.0L257.6 44.1L258.8 43.1L260.0 40.9L261.2 38.2L262.4 36.2L263.6 36.1L264.8 38.1L266.0 41.6L267.2 45.0L268.4 47.3L269.6 48.0L270.8 47.2L272.0 46.0L273.2 44.8L274.4 43.7L275.6 42.1L276.8 39.4L278.0 35.2L279.2 30.5L280.4 26.6L281.6 24.9L282.8 26.0L284.0 29.6L285.2 34.3L286.4 38.9L287.6 42.3L288.8 44.6L290.0 46.2L291.2 47.7L292.4 49.0L293.6 49.3L294.8 48.0L296.0 44.6L297.2 39.8L298.4 34.9L299.6 31.7L300.8 31.2L302.0 33.3L303.2 37.1L304.4 41.3L305.6 44.8L306.8 47.2L308.0 49.0L309.2 50.4L310.4 51.4L311.6 51.4L312.8 49.4L314.0 44.9L315.2 38.3L316.4 31.1L317.6 25.1L318.8 21.8L320.0 21.8L321.2 24.4L322.4 28.5L323.6 32.9L324.8 37.2L326.0 41.4L327.2 45.8L328.4 50.1L329.6 53.6L330.8 55.0L332.0 53.4L333.2 48.9L334.4 42.5L335.6 36.1L336.8 31.4L338.0 29.5L339.2 30.2L340.4 32.5L341.6 35.6L342.8 38.8L344.0 42.3L345.2 46.3L346.4 50.6L347.6 54.4L348.8 56.4L350.0 55.4L351.2 51.0L352.4 43.9L353.6 35.9L354.8 28.9L356.0 24.2L357.2 22.3L358.4 22.5L359.6 24.1L360.8 26.6L362.0 30.1L363.2 35.0L364.4 41.1L365.6 47.7L366.8 53.4L368.0 56.5L369.2 56.0L370.4 52.3L371.6 46.6L372.8 40.6L374.0 36.0L375.2 33.2L376.4 32.0L377.6 31.8L378.8 32.4L380.0 33.8L381.2 36.6L382.4 41.1L383.6 46.8L384.8 52.3L386.0 55.8L387.2 56.2L388.4 53.2L389.6 47.7L390.8 41.2L392.0 35.4"/>
+        <text x="8" y="76">Schematic knee angle, three strides</text>
+        <path class="k-t f-n" stroke-width="2" stroke-linejoin="round" d="M8.0 121.3L9.3 121.1L10.6 120.8L11.8 120.3L13.1 119.8L14.4 119.1L15.7 118.4L17.0 117.5L18.2 116.5L19.5 115.5L20.8 114.6L22.1 113.8L23.4 113.1L24.6 112.7L25.9 112.6L27.2 112.7L28.5 113.1L29.8 113.8L31.0 114.6L32.3 115.5L33.6 116.5L34.9 117.5L36.2 118.4L37.4 119.1L38.7 119.8L40.0 120.3L41.3 120.8L42.6 121.1L43.8 121.3L45.1 121.4L46.4 121.5L47.7 121.6L49.0 121.7L50.2 121.7L51.5 121.7L52.8 121.7L54.1 121.7L55.4 121.7L56.6 121.7L57.9 121.7L59.2 121.7L60.5 121.7L61.8 121.7L63.0 121.7L64.3 121.7L65.6 121.7L66.9 121.7L68.2 121.6L69.4 121.6L70.7 121.5L72.0 121.4L73.3 121.2L74.6 121.0L75.8 120.6L77.1 120.1L78.4 119.5L79.7 118.6L81.0 117.6L82.2 116.2L83.5 114.6L84.8 112.7L86.1 110.4L87.4 107.9L88.6 105.2L89.9 102.3L91.2 99.4L92.5 96.6L93.8 93.9L95.0 91.6L96.3 89.8L97.6 88.5L98.9 87.8L100.2 87.8L101.4 88.5L102.7 89.8L104.0 91.6L105.3 93.9L106.6 96.6L107.8 99.4L109.1 102.3L110.4 105.2L111.7 107.9L113.0 110.4L114.2 112.7L115.5 114.6L116.8 116.2L118.1 117.6L119.4 118.6L120.6 119.5L121.9 120.1L123.2 120.6L124.5 121.0L125.8 121.2L127.0 121.4L128.3 121.5L129.6 121.6L130.9 121.6L132.2 121.7L133.4 121.7L134.7 121.7L136.0 121.3L137.3 121.1L138.6 120.8L139.8 120.3L141.1 119.8L142.4 119.1L143.7 118.4L145.0 117.5L146.2 116.5L147.5 115.5L148.8 114.6L150.1 113.8L151.4 113.1L152.6 112.7L153.9 112.6L155.2 112.7L156.5 113.1L157.8 113.8L159.0 114.6L160.3 115.5L161.6 116.5L162.9 117.5L164.2 118.4L165.4 119.1L166.7 119.8L168.0 120.3L169.3 120.8L170.6 121.1L171.8 121.3L173.1 121.4L174.4 121.5L175.7 121.6L177.0 121.7L178.2 121.7L179.5 121.7L180.8 121.7L182.1 121.7L183.4 121.7L184.6 121.7L185.9 121.7L187.2 121.7L188.5 121.7L189.8 121.7L191.0 121.7L192.3 121.7L193.6 121.7L194.9 121.7L196.2 121.6L197.4 121.6L198.7 121.5L200.0 121.4L201.3 121.2L202.6 121.0L203.8 120.6L205.1 120.1L206.4 119.5L207.7 118.6L209.0 117.6L210.2 116.2L211.5 114.6L212.8 112.7L214.1 110.4L215.4 107.9L216.6 105.2L217.9 102.3L219.2 99.4L220.5 96.6L221.8 93.9L223.0 91.6L224.3 89.8L225.6 88.5L226.9 87.8L228.2 87.8L229.4 88.5L230.7 89.8L232.0 91.6L233.3 93.9L234.6 96.6L235.8 99.4L237.1 102.3L238.4 105.2L239.7 107.9L241.0 110.4L242.2 112.7L243.5 114.6L244.8 116.2L246.1 117.6L247.4 118.6L248.6 119.5L249.9 120.1L251.2 120.6L252.5 121.0L253.8 121.2L255.0 121.4L256.3 121.5L257.6 121.6L258.9 121.6L260.2 121.7L261.4 121.7L262.7 121.7L264.0 121.3L265.3 121.1L266.6 120.8L267.8 120.3L269.1 119.8L270.4 119.1L271.7 118.4L273.0 117.5L274.2 116.5L275.5 115.5L276.8 114.6L278.1 113.8L279.4 113.1L280.6 112.7L281.9 112.6L283.2 112.7L284.5 113.1L285.8 113.8L287.0 114.6L288.3 115.5L289.6 116.5L290.9 117.5L292.2 118.4L293.4 119.1L294.7 119.8L296.0 120.3L297.3 120.8L298.6 121.1L299.8 121.3L301.1 121.4L302.4 121.5L303.7 121.6L305.0 121.7L306.2 121.7L307.5 121.7L308.8 121.7L310.1 121.7L311.4 121.7L312.6 121.7L313.9 121.7L315.2 121.7L316.5 121.7L317.8 121.7L319.0 121.7L320.3 121.7L321.6 121.7L322.9 121.7L324.2 121.6L325.4 121.6L326.7 121.5L328.0 121.4L329.3 121.2L330.6 121.0L331.8 120.6L333.1 120.1L334.4 119.5L335.7 118.6L337.0 117.6L338.2 116.2L339.5 114.6L340.8 112.7L342.1 110.4L343.4 107.9L344.6 105.2L345.9 102.3L347.2 99.4L348.5 96.6L349.8 93.9L351.0 91.6L352.3 89.8L353.6 88.5L354.9 87.8L356.2 87.8L357.4 88.5L358.7 89.8L360.0 91.6L361.3 93.9L362.6 96.6L363.8 99.4L365.1 102.3L366.4 105.2L367.7 107.9L369.0 110.4L370.2 112.7L371.5 114.6L372.8 116.2L374.1 117.6L375.4 118.6L376.6 119.5L377.9 120.1L379.2 120.6L380.5 121.0L381.8 121.2L383.0 121.4L384.3 121.5L385.6 121.6L386.9 121.6L388.2 121.7L389.4 121.7L390.7 121.7L392.0 121.3"/>
+      </svg>
+      <p>Illustrative signals, not participant data.</p>
+    </div>
+  </figure>
 </div>
-</article>
-<article class="rounded-xl border border-outline-variant/20 bg-surface-container/40 p-6 md:p-8">
-<header class="mb-4 pb-4 border-b border-outline-variant/15">
-<h3 class="text-xl font-bold text-on-surface">University at Buffalo</h3>
-<p class="text-secondary font-medium mt-1">MPS in Data Science &amp; Applications</p>
-<p class="text-sm text-on-surface-variant mt-2">Jan 2025 – Dec 2025 · GPA 3.097</p>
-</header>
-<ul class="space-y-2.5 text-on-surface-variant text-sm list-disc list-outside pl-5">
-<li>Coursework: Statistical Data Mining, Deep Learning, Data Models &amp; Query Language.</li>
-<li>Graduate research projects in public health analytics, predictive modeling, and BI dashboards.</li>
-</ul>
-</article>
-<article class="rounded-xl border border-outline-variant/20 bg-surface-container/40 p-6 md:p-8">
-<header class="mb-4 pb-4 border-b border-outline-variant/15">
-<h3 class="text-xl font-bold text-on-surface">Rajalakshmi Engineering College</h3>
-<p class="text-primary font-medium mt-1">B.E., Electronics &amp; Communication Engineering</p>
-<p class="text-sm text-on-surface-variant mt-2">Chennai, India · Oct 2020 – May 2024 · CGPA 7.83</p>
-</header>
-</article>
-</div>
-</div>
-</div>
+
+<!-- ===================== Featured research ===================== -->
+<section class="blk" id="featured">
+  <div class="wrap">
+    <h2>Featured research</h2>
+    <p class="intro">Four projects that show the range of the work: movement, brain injury, genomics and occupational exposure. Figures show study design only; no unpublished results appear here.</p>
+    <div class="feats">
+
+      <article class="feat lead">
+        <div class="fviz">
+          <svg viewBox="0 0 560 270" role="img" aria-label="Schematic knee flexion curve across one gait cycle, with stance and swing phases marked">
+            <rect class="f-s" x="40" y="20" width="500" height="200" rx="8"/>
+            <rect class="f-ts" x="40" y="20" width="305" height="200" rx="8"/>
+            <line class="k-m" x1="345" y1="20" x2="345" y2="220" stroke-dasharray="3 4"/>
+            <text class="b" x="52" y="40">Stance</text><text class="b" x="357" y="40">Swing</text>
+            <path class="k-t f-n" stroke-width="3" stroke-linejoin="round" d="M40.0 199.6L45.0 198.8L50.0 197.6L55.0 196.0L60.0 193.9L65.0 191.4L70.0 188.4L75.0 185.0L80.0 181.3L85.0 177.6L90.0 174.0L95.0 170.8L100.0 168.4L105.0 166.8L110.0 166.2L115.0 166.8L120.0 168.4L125.0 170.8L130.0 174.0L135.0 177.6L140.0 181.3L145.0 185.0L150.0 188.4L155.0 191.4L160.0 193.9L165.0 196.0L170.0 197.6L175.0 198.8L180.0 199.6L185.0 200.2L190.0 200.6L195.0 200.9L200.0 201.0L205.0 201.1L210.0 201.2L215.0 201.2L220.0 201.2L225.0 201.2L230.0 201.2L235.0 201.2L240.0 201.2L245.0 201.2L250.0 201.2L255.0 201.2L260.0 201.2L265.0 201.1L270.0 201.1L275.0 200.9L280.0 200.7L285.0 200.4L290.0 200.0L295.0 199.3L300.0 198.3L305.0 197.0L310.0 195.2L315.0 192.7L320.0 189.5L325.0 185.4L330.0 180.2L335.0 174.0L340.0 166.6L345.0 158.0L350.0 148.5L355.0 138.1L360.0 127.1L365.0 115.9L370.0 105.1L375.0 95.0L380.0 86.1L385.0 79.0L390.0 74.0L395.0 71.4L400.0 71.4L405.0 74.0L410.0 79.0L415.0 86.1L420.0 95.0L425.0 105.1L430.0 115.9L435.0 127.1L440.0 138.1L445.0 148.5L450.0 158.0L455.0 166.6L460.0 174.0L465.0 180.2L470.0 185.4L475.0 189.5L480.0 192.7L485.0 195.2L490.0 197.0L495.0 198.3L500.0 199.3L505.0 200.0L510.0 200.4L515.0 200.7L520.0 200.9L525.0 201.1L530.0 201.1L535.0 201.2L540.0 201.2"/>
+            <circle class="f-i" cx="395.0" cy="71.4" r="6"/>
+            <text class="m" x="395.0" y="71.4" dx="14" dy="-4">Peak swing flexion</text>
+            <text class="m" x="40" y="238">Heel strike</text><text class="m" x="540" y="238" text-anchor="end">Next heel strike</text>
+            <text class="m" x="40" y="260">Schematic knee flexion across one gait cycle. Not participant data.</text>
+          </svg>
+        </div>
+        <div class="fbody">
+          <p class="status wip"><i></i>Data collection under way</p>
+          <h3>OpenCap markerless gait analysis</h3>
+          <p>3D movement analysis from smartphone video, without a motion lab. I run participant sessions, check data quality, and process the kinematic outputs in Python to extract gait and balance features.</p>
+          <dl class="facts">
+            <div><dt>Tasks</dt><dd>Walking, fast walking, squat, standing march</dd></div>
+            <div><dt>Participants</dt><dd>Students at Central Michigan University</dd></div>
+            <div><dt>Method</dt><dd>OpenCap markerless motion capture, kinematic feature extraction</dd></div>
+          </dl>
+          <a class="btn ghost" href="#p-opencap">Open the case study</a>
+        </div>
+      </article>
+
+      <article class="feat">
+        <div class="fviz">
+          <svg viewBox="0 0 360 190" role="img" aria-label="Five predictor blocks feeding a gradient boosting model that predicts long-term cognitive outcome; each block is removed in turn">
+            <g>
+              <rect class="f-s k-i" x="10" y="12" width="156" height="24" rx="5"/><text x="20" y="29">Acute injury severity</text>
+              <rect class="f-s k-i" x="10" y="42" width="156" height="24" rx="5"/><text x="20" y="59">Baseline function</text>
+              <rect class="f-s k-i" x="10" y="72" width="156" height="24" rx="5"/><text x="20" y="89">Substance use</text>
+              <rect class="f-s k-i" x="10" y="102" width="156" height="24" rx="5"/><text x="20" y="119">Psychiatric history</text>
+              <rect class="f-s k-i" x="10" y="132" width="156" height="24" rx="5"/><text x="20" y="149">Demographics</text>
+            </g>
+            <path class="k-m f-n" d="M166 24C196 24 196 62 222 62M166 54C196 54 196 62 222 62M166 84C196 84 196 62 222 62M166 114C196 114 196 62 222 62M166 144C196 144 196 62 222 62"/>
+            <rect class="f-i" x="222" y="42" width="128" height="40" rx="6"/><text x="286" y="59" text-anchor="middle" style="fill:var(--paper);font-weight:600">Gradient boosting</text><text x="286" y="74" text-anchor="middle" style="fill:var(--paper)">with SHAP</text>
+            <line class="k-m" x1="286" y1="82" x2="286" y2="112"/>
+            <rect class="f-s k-i" x="222" y="112" width="128" height="40" rx="6"/><text x="286" y="129" text-anchor="middle" class="b">Long-term</text><text x="286" y="144" text-anchor="middle" class="b">cognitive outcome</text>
+            <text class="m" x="10" y="180">Each block is removed in turn to see what the model loses.</text>
+          </svg>
+        </div>
+        <div class="fbody">
+          <p class="status wip"><i></i>Manuscript in preparation</p>
+          <h3>Military TBI cognitive outcome prediction</h3>
+          <p>An interpretable model of long-term cognitive impairment after traumatic brain injury, built to test how much acute severity explains compared with baseline function, substance use, psychiatric history and demographics.</p>
+          <dl class="facts">
+            <div><dt>Cohort</dt><dd>1,109 military and veteran participants</dd></div>
+            <div><dt>Data</dt><dd>TBIMS National Database</dd></div>
+            <div><dt>Validation</dt><dd>Repeated stratified cross-validation, leave-one-block-out</dd></div>
+          </dl>
+          <a class="btn ghost" href="#p-tbi">Open the case study</a>
+        </div>
+      </article>
+
+      <article class="feat">
+        <div class="fviz">
+          <svg viewBox="0 0 360 190" role="img" aria-label="Five-step curation workflow for the genomic atlas">
+            <line class="k-t" x1="24" y1="22" x2="24" y2="166" stroke-width="2"/>
+            <g class="f-s k-t" stroke-width="2"><circle cx="24" cy="22" r="11"/><circle cx="24" cy="58" r="11"/><circle cx="24" cy="94" r="11"/><circle cx="24" cy="130" r="11"/><circle cx="24" cy="166" r="11"/></g>
+            <g text-anchor="middle" class="b"><text x="24" y="26" class="b">1</text><text x="24" y="62" class="b">2</text><text x="24" y="98" class="b">3</text><text x="24" y="134" class="b">4</text><text x="24" y="170" class="b">5</text></g>
+            <text x="46" y="26">Curate candidate genes and variants</text>
+            <text x="46" y="62">Compile allele frequencies from public datasets</text>
+            <text x="46" y="98">Screen variants in GenomeIndia</text>
+            <text x="46" y="134">Annotate pathways and inflammatory mechanisms</text>
+            <text x="46" y="170">Select pharmacogenetic markers</text>
+          </svg>
+        </div>
+        <div class="fbody">
+          <p class="status wip"><i></i>Catalog in progress</p>
+          <h3>Indian ASCVD Genomic Atlas</h3>
+          <p>A catalog of atherosclerotic cardiovascular disease genes and variants in the Indian population, built with a team at the Department of Precision Medicine, SRM Trichy.</p>
+          <dl class="facts">
+            <div><dt>Population</dt><dd>Indian, screened in GenomeIndia data</dd></div>
+            <div><dt>Scope</dt><dd>ASCVD risk genes, variants and pharmacogenetic markers</dd></div>
+            <div><dt>My part</dt><dd>Curation, frequency compilation and annotation, as a research volunteer</dd></div>
+          </dl>
+          <a class="btn ghost" href="#p-atlas">Open the case study</a>
+        </div>
+      </article>
+
+      <article class="feat">
+        <div class="fviz">
+          <svg viewBox="0 0 360 190" role="img" aria-label="Thirty participants: 14 Parkinson's disease patients and 16 welders, with the five-stage Hoehn and Yahr scale below">
+            <g class="f-t"><circle cx="18" cy="18" r="6"/><circle cx="36" cy="18" r="6"/><circle cx="54" cy="18" r="6"/><circle cx="72" cy="18" r="6"/><circle cx="90" cy="18" r="6"/><circle cx="108" cy="18" r="6"/><circle cx="126" cy="18" r="6"/><circle cx="18" cy="36" r="6"/><circle cx="36" cy="36" r="6"/><circle cx="54" cy="36" r="6"/><circle cx="72" cy="36" r="6"/><circle cx="90" cy="36" r="6"/><circle cx="108" cy="36" r="6"/><circle cx="126" cy="36" r="6"/></g>
+            <text x="150" y="31">14 Parkinson's disease patients</text>
+            <g class="f-i"><circle cx="18" cy="70" r="6"/><circle cx="36" cy="70" r="6"/><circle cx="54" cy="70" r="6"/><circle cx="72" cy="70" r="6"/><circle cx="90" cy="70" r="6"/><circle cx="108" cy="70" r="6"/><circle cx="126" cy="70" r="6"/><circle cx="144" cy="70" r="6"/><circle cx="18" cy="88" r="6"/><circle cx="36" cy="88" r="6"/><circle cx="54" cy="88" r="6"/><circle cx="72" cy="88" r="6"/><circle cx="90" cy="88" r="6"/><circle cx="108" cy="88" r="6"/><circle cx="126" cy="88" r="6"/><circle cx="144" cy="88" r="6"/></g>
+            <text x="168" y="83">16 welders, chronic exposure</text>
+            <text class="m" x="18" y="126">Welders' balance is projected onto the Hoehn and Yahr scale</text>
+            <line class="k-k" x1="30" y1="150" x2="330" y2="150" stroke-width="2"/>
+            <g class="k-k" stroke-width="2"><line x1="30" y1="144" x2="30" y2="156"/><line x1="105" y1="144" x2="105" y2="156"/><line x1="180" y1="144" x2="180" y2="156"/><line x1="255" y1="144" x2="255" y2="156"/><line x1="330" y1="144" x2="330" y2="156"/></g>
+            <g text-anchor="middle"><text x="30" y="176">Stage 1</text><text x="105" y="176">2</text><text x="180" y="176">3</text><text x="255" y="176">4</text><text x="330" y="176">5</text></g>
+          </svg>
+        </div>
+        <div class="fbody">
+          <p class="status"><i></i>Exploratory analysis complete</p>
+          <h3>Parkinsonian motor balance phenotypes</h3>
+          <p>A model trained on Parkinson's disease patients, used to ask whether chronically exposed welders show balance patterns that resemble early Parkinsonian impairment.</p>
+          <dl class="facts">
+            <div><dt>Cohort</dt><dd>30 participants: 14 patients, 16 male welders</dd></div>
+            <div><dt>Design</dt><dd>Exploratory, cross-sectional</dd></div>
+            <div><dt>Target</dt><dd>Hoehn and Yahr motor severity stage</dd></div>
+          </dl>
+          <a class="btn ghost" href="#p-welders">Open the case study</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
 </section>
-<!-- Projects -->
-<section class="max-w-7xl mx-auto px-4 sm:px-6 py-24 scroll-mt-24" id="projects">
-<h2 class="text-3xl font-headline font-bold mb-12">Analytics &amp; Research Projects</h2>
-<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-<div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-40 bg-gradient-to-br from-primary/20 to-secondary/20 relative">
-<div class="absolute bottom-4 left-4">
-<span class="text-[10px] px-2 py-1 rounded-md bg-primary/20 text-primary font-bold backdrop-blur-md">TBIMS · ML</span>
-</div>
-</div>
-<div class="p-6 flex-grow space-y-3">
-<h3 class="text-lg font-bold">Long-Term Cognitive Outcomes After Military TBI</h3>
-<p class="text-xs text-on-surface-variant leading-relaxed">Analyzed 1,109 TBIMS participants with gradient boosting, cross-validation, and SHAP to evaluate predictors of long-term cognitive impairment beyond acute severity alone.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] font-bold text-outline">XGBOOST</span>
-<span class="text-[10px] font-bold text-outline">SHAP</span>
-<span class="text-[10px] font-bold text-outline">CROSS-VAL</span>
-</div>
-</div>
-</div>
-<div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-40 bg-gradient-to-br from-secondary/20 to-primary/20 relative">
-<div class="absolute bottom-4 left-4">
-<span class="text-[10px] px-2 py-1 rounded-md bg-secondary/20 text-secondary font-bold backdrop-blur-md">NHANES</span>
-</div>
-</div>
-<div class="p-6 flex-grow space-y-3">
-<h3 class="text-lg font-bold">Heavy Metal Exposure &amp; Functional Disability</h3>
-<p class="text-xs text-on-surface-variant leading-relaxed">NHANES 2011–2016 analysis linking blood metal concentrations to functional disability with covariate-adjusted statistical and ML models.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] font-bold text-outline">NHANES</span>
-<span class="text-[10px] font-bold text-outline">REGRESSION</span>
-<span class="text-[10px] font-bold text-outline">ML</span>
-</div>
-</div>
-<div class="p-6 pt-0">
-<a class="w-full flex items-center justify-center py-2.5 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px]" href="https://github.com/Santhakumarramesh/occupational-exposure-NHANES" target="_blank" rel="noopener noreferrer">GitHub</a>
-</div>
-</div>
-<div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-40 bg-gradient-to-br from-primary/15 to-secondary/15 relative">
-<div class="absolute bottom-4 left-4">
-<span class="text-[10px] px-2 py-1 rounded-md bg-primary/20 text-primary font-bold backdrop-blur-md">CLINICAL ML</span>
-</div>
-</div>
-<div class="p-6 flex-grow space-y-3">
-<h3 class="text-lg font-bold">Motor Balance Phenotypes in Welders</h3>
-<p class="text-xs text-on-surface-variant leading-relaxed">Cross-sectional study (n=30) projecting welder balance into Hoehn &amp; Yahr severity space using a Parkinson's-trained predictive framework.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] font-bold text-outline">XGBOOST</span>
-<span class="text-[10px] font-bold text-outline">LOOCV</span>
-</div>
-</div>
-<div class="p-6 pt-0">
-<a class="w-full flex items-center justify-center py-2.5 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px]" href="https://github.com/Santhakumarramesh/motor-balance-pd-welders" target="_blank" rel="noopener noreferrer">GitHub</a>
-</div>
-</div>
-<div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-40 bg-gradient-to-br from-secondary/15 to-primary/15 relative">
-<div class="absolute bottom-4 left-4">
-<span class="text-[10px] px-2 py-1 rounded-md bg-secondary/20 text-secondary font-bold backdrop-blur-md">BI &amp; SQL</span>
-</div>
-</div>
-<div class="p-6 flex-grow space-y-3">
-<h3 class="text-lg font-bold">Hospital Operations Analytics</h3>
-<p class="text-xs text-on-surface-variant leading-relaxed">SQL-driven performance analysis, Power BI dashboards, and automated ETL reducing manual reporting time by ~30%.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] font-bold text-outline">SQL</span>
-<span class="text-[10px] font-bold text-outline">POWER BI</span>
-<span class="text-[10px] font-bold text-outline">ETL</span>
-</div>
-</div>
-<div class="p-6 pt-0">
-<a class="w-full flex items-center justify-center py-2.5 text-xs font-bold border border-outline-variant/20 rounded-lg hover:bg-white/5 transition-colors min-h-[44px]" href="https://github.com/Santhakumarramesh/Hospital-Visit-Analysis" target="_blank" rel="noopener noreferrer">GitHub</a>
-</div>
-</div>
-<div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-40 bg-gradient-to-br from-primary/20 to-secondary/20 relative">
-<div class="absolute bottom-4 left-4">
-<span class="text-[10px] px-2 py-1 rounded-md bg-primary/20 text-primary font-bold backdrop-blur-md">PREDICTIVE</span>
-</div>
-</div>
-<div class="p-6 flex-grow space-y-3">
-<h3 class="text-lg font-bold">Customer Risk Prediction Model</h3>
-<p class="text-xs text-on-surface-variant leading-relaxed">2,000+ customer records analyzed with KNN and logistic regression (AUC 0.82); visualizations for non-technical stakeholders.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] font-bold text-outline">KNN</span>
-<span class="text-[10px] font-bold text-outline">LOGISTIC REG</span>
-<span class="text-[10px] font-bold text-outline">AUC 0.82</span>
-</div>
-</div>
-</div>
-<div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant/5 flex flex-col">
-<div class="h-40 bg-gradient-to-br from-secondary/20 to-primary/20 relative">
-<div class="absolute bottom-4 left-4">
-<span class="text-[10px] px-2 py-1 rounded-md bg-secondary/20 text-secondary font-bold backdrop-blur-md">PUBLIC HEALTH</span>
-</div>
-</div>
-<div class="p-6 flex-grow space-y-3">
-<h3 class="text-lg font-bold">NHANES Health Data Analysis</h3>
-<p class="text-xs text-on-surface-variant leading-relaxed">Integrated 10K+ survey records across domains; custom statistical models for program evaluation insights.</p>
-<div class="flex flex-wrap gap-2">
-<span class="text-[10px] font-bold text-outline">PYTHON</span>
-<span class="text-[10px] font-bold text-outline">STATS</span>
-<span class="text-[10px] font-bold text-outline">10K+ ROWS</span>
-</div>
-</div>
-</div>
-</div>
+
+<!-- ===================== Interactive Research Lab ===================== -->
+<section class="blk" id="lab">
+  <div class="wrap">
+    <h2>Interactive Research Lab</h2>
+    <p class="intro">Five ideas from my research, as working demonstrations. Pick one, move the controls and watch the chart respond. All data here is synthetic and generated in your browser. None of it comes from study participants, and none of it is clinical guidance.</p>
+    <noscript><p class="nojs-note">The demonstrations need JavaScript. They cover SHAP explanations, EEG rhythms, the gait cycle, decision thresholds with ROC analysis, and survey weighting.</p></noscript>
+
+    <div class="tabs needs-js" role="tablist" aria-label="Choose a demonstration">
+      <button class="tab" role="tab" id="t-shap" aria-controls="b-shap" aria-selected="true"><b>Explain a prediction</b><span>SHAP: split one risk score into feature contributions</span></button>
+      <button class="tab" role="tab" id="t-eeg" aria-controls="b-eeg" aria-selected="false" tabindex="-1"><b>EEG rhythms</b><span>Mix five frequency bands and read the spectrum</span></button>
+      <button class="tab" role="tab" id="t-gait" aria-controls="b-gait" aria-selected="false" tabindex="-1"><b>Gait cycle</b><span>One stride as a knee-angle curve</span></button>
+      <button class="tab" role="tab" id="t-thr" aria-controls="b-thr" aria-selected="false" tabindex="-1"><b>Decision threshold</b><span>ROC curve and confusion matrix at any cut-off</span></button>
+      <button class="tab" role="tab" id="t-wt" aria-controls="b-wt" aria-selected="false" tabindex="-1"><b>Survey weights</b><span>Why a raw survey sample misleads</span></button>
+    </div>
+
+    <!-- SHAP -->
+    <div class="bench needs-js" id="b-shap" role="tabpanel" aria-labelledby="t-shap">
+      <div>
+        <h3>Why did the model say that?</h3>
+        <span class="synth">Synthetic: simulated fall-risk model with invented weights</span>
+        <p class="why">SHAP splits one prediction into a contribution from each input. The contributions start from a baseline and add up exactly to this patient's prediction.</p>
+        <p class="how"><strong>Try it:</strong> change the patient's values. Indigo bars push the risk up, teal bars push it down, and the chain always ends at the prediction.</p>
+        <div class="ctrl"><label for="s-age">Age <output id="v-age"></output></label><input type="range" id="s-age" min="50" max="90" step="1" value="78"></div>
+        <div class="ctrl"><label for="s-spd">Gait speed <output id="v-spd"></output></label><input type="range" id="s-spd" min="0.4" max="1.6" step="0.05" value="0.8"></div>
+        <div class="ctrl"><label for="s-med">Daily medications <output id="v-med"></output></label><input type="range" id="s-med" min="0" max="12" step="1" value="6"></div>
+        <label class="check"><input type="checkbox" id="s-fall"> Fell in the last year</label>
+        <button type="button" class="btn ghost small reset">Reset this demo</button>
+        <div class="stats">
+          <div><b id="shbase">0</b><span>Baseline risk</span></div>
+          <div><b id="shpt">0</b><span>This patient</span></div>
+          <div><b id="shsum">0</b><span>Total shift, log-odds</span></div>
+        </div>
+        <p class="used">Related project: <a href="#p-tbi">TBI cognitive outcome model</a>, where SHAP ranks the predictors.</p>
+        <p class="disclaimer">Educational demonstration only. It runs on synthetic data, is not a medical device, and must not be used for diagnosis, treatment or any other clinical decision.</p>
+      </div>
+      <div class="viz">
+        <div class="chart"><svg id="shapsvg" viewBox="0 0 640 390" role="img" aria-label="Waterfall chart from the baseline risk to this patient's risk, one feature at a time" aria-describedby="shapnote"></svg></div>
+        <p class="note" id="shapnote" aria-live="polite"></p>
+        <p class="note"><strong>Reading it correctly.</strong> The contributions add up on the log-odds scale, not in percentage points. The axis is labelled with the matching probabilities, so bars of equal length move the percentage by different amounts. The baseline is the model's average log-odds across the cohort, which is not the same number as the cohort's average risk. For an additive model with features treated as independent, each SHAP value is the feature's weight times the patient's distance from the cohort mean. Tree models such as gradient boosting need TreeSHAP to produce the same kind of decomposition.</p>
+      </div>
+    </div>
+
+    <!-- EEG -->
+    <div class="bench needs-js" id="b-eeg" role="tabpanel" aria-labelledby="t-eeg" hidden>
+      <div>
+        <h3>The five EEG rhythms</h3>
+        <span class="synth">Synthetic: teaching simulation, not recorded EEG</span>
+        <p class="why">EEG is usually summarised by how much power sits in each frequency band. Here the band shares are measured from the simulated signal's spectrum, the way they would be from a recording.</p>
+        <p class="how"><strong>Try it:</strong> start from a state, then move a band's slider and watch both the trace and its spectrum change.</p>
+        <div class="presets" id="eegpre" role="group" aria-label="Example states">
+          <button type="button" class="chip" value="relaxed">Relaxed, eyes closed</button>
+          <button type="button" class="chip" value="focus">Focused on a task</button>
+          <button type="button" class="chip" value="drowsy">Drowsy</button>
+          <button type="button" class="chip" value="sleep">Deep sleep</button>
+        </div>
+        <div class="mini">
+          <label for="e-delta">Delta<span>0.5 to 4 Hz</span></label><input type="range" id="e-delta" min="0" max="100" value="15">
+          <label for="e-theta">Theta<span>4 to 8 Hz</span></label><input type="range" id="e-theta" min="0" max="100" value="20">
+          <label for="e-alpha">Alpha<span>8 to 13 Hz</span></label><input type="range" id="e-alpha" min="0" max="100" value="90">
+          <label for="e-beta">Beta<span>13 to 30 Hz</span></label><input type="range" id="e-beta" min="0" max="100" value="20">
+          <label for="e-gamma">Gamma<span>30 to 45 Hz</span></label><input type="range" id="e-gamma" min="0" max="100" value="8">
+        </div>
+        <button type="button" class="btn ghost small reset">Reset this demo</button>
+        <p class="used">Related: my <a href="#interests">research interests</a> in EEG and brain–computer interfaces, and the opinion article on <a href="#p-opinion">AI in neurorehabilitation</a>.</p>
+        <p class="disclaimer">Educational demonstration only. It runs on synthetic data, is not a medical device, and must not be used for diagnosis, treatment or any other clinical decision.</p>
+      </div>
+      <div class="viz">
+        <div class="chart"><svg id="eegsvg" viewBox="0 0 640 360" role="img" aria-label="Simulated EEG trace above its amplitude spectrum, with the delta, theta, alpha, beta and gamma bands marked" aria-describedby="eegnote"></svg></div>
+        <p class="note" id="eegnote" aria-live="polite"></p>
+        <p class="note"><strong>Reading it correctly.</strong> The sliders set the amplitude of each rhythm in microvolts. Power goes with amplitude squared, so doubling a slider roughly quadruples that band's power. Shares are relative power from a discrete Fourier transform of the 2-second trace (0.5 Hz resolution), over 0.5 to 45 Hz, and include a small 1/f background that real EEG always has. The state labels are textbook simplifications: real band power varies by electrode, person and task. Brain–computer interfaces use changes in these rhythms, for example the drop in the 8 to 13 Hz and beta rhythms over sensorimotor cortex when a movement is imagined.</p>
+      </div>
+    </div>
+
+    <!-- Gait -->
+    <div class="bench needs-js" id="b-gait" role="tabpanel" aria-labelledby="t-gait" hidden>
+      <div>
+        <h3>One stride, read as a curve</h3>
+        <span class="synth">Synthetic: textbook-shaped schematic, not participant data</span>
+        <p class="why">Markerless motion capture turns phone video into joint angles over time. A stride becomes a curve, and features such as peak knee flexion in swing and the share of the stride spent in stance are what the models see.</p>
+        <p class="how"><strong>Try it:</strong> drag the walking speed and follow the three markers: loading response, toe-off and peak swing flexion.</p>
+        <div class="ctrl">
+          <label for="spd">Walking speed <output id="spdv">Comfortable</output></label>
+          <input type="range" id="spd" min="0" max="1" step="0.01" value="0.5">
+        </div>
+        <button type="button" class="btn ghost small reset">Reset this demo</button>
+        <div class="stats">
+          <div><b id="gst">0</b><span>Stride in stance</span></div>
+          <div><b id="gpk">0</b><span>Peak knee flexion</span></div>
+          <div><b id="gcad">0</b><span>Steps per minute</span></div>
+        </div>
+        <p class="used">Related projects: <a href="#p-opencap">OpenCap gait analysis</a> and the planned <a href="#p-ngvs">vestibular stimulation study</a>.</p>
+        <p class="disclaimer">Educational demonstration only. It runs on synthetic data, is not a medical device, and must not be used for diagnosis, treatment or any other clinical decision.</p>
+      </div>
+      <div class="viz">
+        <div class="chart"><svg id="gaitsvg" viewBox="0 0 640 380" role="img" aria-label="Schematic knee flexion angle across one gait cycle, with stance and swing phases marked" aria-describedby="gaitnote"></svg></div>
+        <p class="note" id="gaitnote" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <!-- Threshold -->
+    <div class="bench needs-js" id="b-thr" role="tabpanel" aria-labelledby="t-thr" hidden>
+      <div>
+        <h3>Where you set the cut-off decides who gets missed</h3>
+        <span class="synth">Synthetic: 200 simulated patients</span>
+        <p class="why">A risk model outputs a score, not a decision. Moving the threshold trades missed cases against false alarms, so sensitivity and specificity matter as much as AUC.</p>
+        <p class="how"><strong>Try it:</strong> drag the cut-off. Everything to its right is flagged; the counts on the chart, the point on the ROC curve and the confusion matrix all update together.</p>
+        <div class="ctrl">
+          <label for="thr">Cut-off score for flagging a patient <output id="thrv">0.50</output></label>
+          <input type="range" id="thr" min="0.05" max="0.95" step="0.01" value="0.5">
+        </div>
+        <button type="button" class="btn ghost small reset">Reset this demo</button>
+        <div class="stats">
+          <div><b id="sens">0</b><span>Sensitivity</span></div>
+          <div><b id="spec">0</b><span>Specificity</span></div>
+          <div><b id="ppv">0</b><span>Flags that are right</span></div>
+        </div>
+        <table class="cm">
+          <caption>Confusion matrix at this cut-off</caption>
+          <tr><td style="border:0"></td><th scope="col">Flagged</th><th scope="col">Not flagged</th></tr>
+          <tr><th scope="row">Developed the outcome</th><td class="good"><b id="cm-tp">0</b><span>true positives</span></td><td class="bad"><b id="cm-fn">0</b><span>false negatives (missed)</span></td></tr>
+          <tr><th scope="row">Did not</th><td class="bad"><b id="cm-fp">0</b><span>false positives (false alarms)</span></td><td class="good"><b id="cm-tn">0</b><span>true negatives</span></td></tr>
+        </table>
+        <p class="used">Related projects: <a href="#p-tbi">TBI cognitive outcome model</a> and the <a href="#p-welders">welder balance classifier</a>.</p>
+        <p class="disclaimer">Educational demonstration only. It runs on synthetic data, is not a medical device, and must not be used for diagnosis, treatment or any other clinical decision.</p>
+      </div>
+      <div class="viz">
+        <div class="chart"><svg id="thrsvg" viewBox="0 0 640 384" role="img" aria-label="Simulated risk scores for patients with and without the outcome, with a movable threshold and the matching point on the ROC curve" aria-describedby="thrnote"></svg></div>
+        <p class="note" id="thrnote" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <!-- Survey weights -->
+    <div class="bench needs-js" id="b-wt" role="tabpanel" aria-labelledby="t-wt" hidden>
+      <div>
+        <h3>A survey sample is not the population</h3>
+        <span class="synth">Synthetic: invented population with two age groups</span>
+        <p class="why">NHANES deliberately samples some groups more heavily, so the raw sample overstates whatever is common in those groups. Survey weights put each respondent back in proportion.</p>
+        <p class="how"><strong>Try it:</strong> increase how heavily older adults are sampled and watch the raw estimate drift away from the truth while the weighted one stays put.</p>
+        <div class="ctrl">
+          <label for="ov">Sampling rate for adults 60 and over <output id="ovv">3.0×</output></label>
+          <input type="range" id="ov" min="1" max="6" step="0.1" value="3">
+        </div>
+        <button type="button" class="btn ghost small reset">Reset this demo</button>
+        <div class="stats">
+          <div><b id="wraw">0</b><span>Raw sample estimate</span></div>
+          <div><b id="wwt">0</b><span>Weighted estimate</span></div>
+          <div><b id="wbias">0</b><span>Bias without weights</span></div>
+        </div>
+        <p class="note">In this invented population a mobility limitation affects 40% of people aged 60 and over and 10% of everyone else, so the true prevalence is 16%.</p>
+        <p class="used">Related projects: <a href="#p-metals">heavy metals and functional disability</a> and <a href="#p-vets">veteran mobility patterns</a>, both on NHANES.</p>
+        <p class="disclaimer">Educational demonstration only. It runs on synthetic data, is not a medical device, and must not be used for diagnosis, treatment or any other clinical decision.</p>
+      </div>
+      <div class="viz">
+        <div class="chart"><svg id="wtsvg" viewBox="0 0 640 390" role="img" aria-label="Bar chart comparing the raw sample estimate, the weighted estimate and the true prevalence, with the make-up of the sample" aria-describedby="wtnote"></svg></div>
+        <p class="note" id="wtnote" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
 </section>
-<!-- Certifications -->
-<section class="bg-surface-container-low border-y border-outline-variant/10 py-20 scroll-mt-24" id="certifications">
-<div class="max-w-7xl mx-auto px-4 sm:px-6">
-<h2 class="text-3xl font-headline font-bold mb-10 text-center">Certifications</h2>
-<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 max-w-4xl mx-auto">
-<div class="rounded-xl border border-outline-variant/20 bg-surface-container p-5 flex items-start gap-3">
-<span class="material-symbols-outlined text-primary shrink-0">verified</span>
-<div>
-<p class="font-bold text-on-surface text-sm">Google Data Analytics Professional</p>
-<p class="text-xs text-on-surface-variant mt-1">2024</p>
-</div>
-</div>
-<div class="rounded-xl border border-outline-variant/20 bg-surface-container p-5 flex items-start gap-3">
-<span class="material-symbols-outlined text-secondary shrink-0">verified</span>
-<div>
-<p class="font-bold text-on-surface text-sm">IBM Data Science Specialization</p>
-<p class="text-xs text-on-surface-variant mt-1">2024</p>
-</div>
-</div>
-<div class="rounded-xl border border-outline-variant/20 bg-surface-container p-5 flex items-start gap-3">
-<span class="material-symbols-outlined text-primary shrink-0">verified</span>
-<div>
-<p class="font-bold text-on-surface text-sm">SQL for Data Analysis &amp; BI</p>
-<p class="text-xs text-on-surface-variant mt-1">2024</p>
-</div>
-</div>
-<div class="rounded-xl border border-outline-variant/20 bg-surface-container p-5 flex items-start gap-3">
-<span class="material-symbols-outlined text-secondary shrink-0">verified</span>
-<div>
-<p class="font-bold text-on-surface text-sm">Tableau Desktop for Data Visualization</p>
-<p class="text-xs text-on-surface-variant mt-1">2025</p>
-</div>
-</div>
-<div class="rounded-xl border border-outline-variant/20 bg-surface-container p-5 flex items-start gap-3">
-<span class="material-symbols-outlined text-primary shrink-0">verified</span>
-<div>
-<p class="font-bold text-on-surface text-sm">Python for Data Science &amp; Machine Learning</p>
-<p class="text-xs text-on-surface-variant mt-1">2023</p>
-</div>
-</div>
-</div>
-</div>
+
+<!-- ===================== Research map ===================== -->
+<section class="blk" id="map">
+  <div class="wrap">
+    <h2>Research map</h2>
+    <p class="intro hint-d needs-js">Every line is a project. Select a data source, a method or a health question to trace it through the work; the project directory below filters to match.</p>
+    <p class="intro hint-m needs-js">Pick a data source, a method or a health question to see the projects that use it. The project directory below filters to match.</p>
+    <div class="map needs-js" id="mapwrap">
+      <svg id="mapsvg" viewBox="0 0 1120 452" role="group" aria-label="Diagram linking data sources, methods and health questions through ten projects. Each box is a button that filters the project directory."></svg>
+      <div class="mapalt" id="mapalt"></div>
+      <div class="map-read" id="mapread" aria-live="polite"></div>
+    </div>
+    <noscript><p class="nojs-note">The interactive map needs JavaScript. All ten projects are listed in the directory below.</p></noscript>
+  </div>
 </section>
-<!-- Contact -->
-<section class="max-w-5xl mx-auto px-4 sm:px-6 py-16 sm:py-24 scroll-mt-24" id="contact">
-<div class="bg-gradient-to-br from-surface-container to-surface-container-high rounded-2xl p-8 sm:p-12 text-center border border-outline-variant/10 relative overflow-hidden">
-<div class="relative z-10">
-<h2 class="text-3xl sm:text-4xl font-headline font-bold mb-6">Open to Data Analyst roles</h2>
-<p class="text-base sm:text-lg text-on-surface-variant mb-4 max-w-xl mx-auto leading-relaxed">
-                        SQL, Python, Power BI, and predictive analytics — full-time. STEM OPT authorized.
-                    </p>
-<p class="text-sm text-on-surface-variant mb-10">
-<a class="text-primary hover:underline" href="mailto:santhar1500@gmail.com">santhar1500@gmail.com</a>
-                        · +1 716-426-4451 · Mount Pleasant, MI
-                    </p>
-<div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 max-w-md sm:max-w-none mx-auto">
-<a class="bg-primary text-on-primary font-bold px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl hover:shadow-[0_0_20px_rgba(173,198,255,0.3)] transition-all min-h-[44px] inline-flex items-center justify-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="mailto:santhar1500@gmail.com?subject=Data%20Analyst%20role%20inquiry">
-                            Email me
-                        </a>
-<a class="inline-flex items-center justify-center bg-surface-container-highest text-on-surface border border-outline-variant/20 font-bold px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl hover:bg-surface-bright transition-colors min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary" href="Santhakumar_Ramesh_Resume_DataAnalyst.pdf" download="Santhakumar_Ramesh_Resume_DataAnalyst.pdf">Download Resume</a>
-</div>
-</div>
-<div class="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 bg-primary/5 blur-[80px] rounded-full"></div>
-<div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-64 h-64 bg-secondary/5 blur-[80px] rounded-full"></div>
-</div>
+
+<!-- ===================== Project directory ===================== -->
+<section class="blk" id="research">
+  <div class="wrap">
+    <h2>Research directory</h2>
+    <p class="intro">All ten projects, from published-data epidemiology to studies still in design. Open any one for the question, the data, the approach and where it stands.</p>
+    <div class="filters needs-js" id="filters" role="group" aria-label="Filter projects by health question"></div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="plist" id="plist"></div>
+    <noscript>
+      <article class="nocase" id="p-tbi"><h3>Long-term cognitive outcomes after military traumatic brain injury</h3><p class="status wip"><i></i>Manuscript in preparation</p><p>An interpretable model of who goes on to long-term cognitive impairment, and what predicts it beyond how bad the injury looked at first.</p><dl><dt>Question</dt><dd>Does acute injury severity tell us enough about long-term cognitive outcome in military and veteran patients?</dd><dt>Data</dt><dd>1,109 military and veteran participants from the Traumatic Brain Injury Model Systems (TBIMS) National Database.</dd><dt>Approach</dt><dd>Histogram-based gradient boosting, repeated stratified cross-validation, leave-one-block-out analysis and SHAP feature attribution.</dd><dt>My contribution</dt><dd>Analysed the cohort, built the gradient boosting model, and ran the cross-validation, leave-one-block-out and SHAP analyses.</dd><dt>Status</dt><dd>Analysis complete and manuscript in preparation. Results will be added here once the paper is public.</dd><dt>Methods</dt><dd>Gradient boosting and SHAP</dd></dl></article>
+      <article class="nocase" id="p-metals"><h3>Heavy metals in blood and functional disability</h3><p class="status wip"><i></i>Manuscript in preparation</p><p>Whether higher blood metal levels are independently associated with physical functional disability in U.S. adults.</p><dl><dt>Question</dt><dd>Is occupational and environmental heavy-metal exposure independently associated with functional disability?</dd><dt>Data</dt><dd>NHANES 2011–2016, three survey cycles of U.S. adults, including military veterans.</dd><dt>Approach</dt><dd>Statistical modelling adjusted for age, sex, race and ethnicity, and BMI, compared against machine-learning models to rank exposure-related predictors.</dd><dt>My contribution</dt><dd>Analysed the NHANES data, fitted the covariate-adjusted models and compared them with machine-learning models.</dd><dt>Status</dt><dd>Manuscript and abstract being prepared for submission.</dd><dt>Methods</dt><dd>Covariate-adjusted regression, Gradient boosting and SHAP</dd><dt>Code</dt><dd><a href="https://github.com/Santhakumarramesh/occupational-exposure-NHANES">View the code on GitHub</a></dd></dl></article>
+      <article class="nocase" id="p-welders"><h3>Mapping welders&#x27; balance into Parkinson&#x27;s severity space</h3><p class="status"><i></i>Exploratory analysis complete</p><p>A model trained on Parkinson&#x27;s patients, used to ask where chronically exposed welders fall on the Hoehn and Yahr motor scale.</p><dl><dt>Question</dt><dd>Do welders with chronic occupational metal exposure show motor balance patterns that resemble early Parkinsonian impairment?</dd><dt>Data</dt><dd>A cross-sectional cohort of 30 participants.</dd><dt>Approach</dt><dd>A Parkinson&#x27;s-trained predictive framework with leave-one-out cross-validation, projecting welder balance characteristics into Hoehn and Yahr stages.</dd><dt>My contribution</dt><dd>Carried out the exploratory analysis and built the Parkinson&#x27;s-trained framework that projects welder balance onto the severity scale.</dd><dt>Result</dt><dd>Compared balance and postural-instability patterns between diagnosed patients and welders without a diagnosis. Exploratory, given the cohort size.</dd><dt>Methods</dt><dd>Gradient boosting and SHAP</dd><dt>Code</dt><dd><a href="https://github.com/Santhakumarramesh/motor-balance-pd-welders">View the code on GitHub</a></dd></dl></article>
+      <article class="nocase" id="p-vets"><h3>Functional mobility patterns in veterans and non-veterans aged 60 and over</h3><p class="status wip"><i></i>Manuscript in preparation</p><p>Data-driven mobility phenotypes from self-reported limitations, compared between veterans and non-veterans.</p><dl><dt>Question</dt><dd>Do older U.S. veterans show distinct patterns of mobility limitation compared with non-veterans?</dd><dt>Data</dt><dd>NHANES 2011–2016, adults aged 60 and older.</dd><dt>Approach</dt><dd>Latent class analysis of self-reported mobility items, including stair climbing, with sensitivity analyses on how equipment-assisted stair responses are coded.</dd><dt>My contribution</dt><dd>Ran the latent class analysis and the stair-coding sensitivity analyses. Preparing the manuscript and abstract under faculty supervision.</dd><dt>Status</dt><dd>Class membership compared between veterans and non-veterans; manuscript and abstract in preparation under faculty supervision.</dd><dt>Methods</dt><dd>Latent class analysis</dd></dl></article>
+      <article class="nocase" id="p-opencap"><h3>Markerless gait and movement analysis with OpenCap</h3><p class="status wip"><i></i>Data collection under way</p><p>3D movement data from smartphone video, collected from student participants at Central Michigan University.</p><dl><dt>Question</dt><dd>What can everyday movement tasks, captured without a motion lab, tell us about gait and balance?</dd><dt>Data</dt><dd>OpenCap sessions with student participants, recorded on smartphones.</dd><dt>Approach</dt><dd>Participant sessions and data quality checks, then Python processing of kinematic outputs to extract gait and balance features.</dd><dt>My contribution</dt><dd>Run participant sessions, collect the movement data, check its quality, and process the kinematic outputs in Python.</dd><dt>Status</dt><dd>Collection and feature extraction in progress.</dd><dt>Methods</dt><dd>Kinematic feature extraction</dd></dl></article>
+      <article class="nocase" id="p-ngvs"><h3>Noisy galvanic vestibular stimulation, balance and gait</h3><p class="status wip"><i></i>Ethics application in preparation</p><p>A planned study of whether low-level vestibular stimulation changes balance and gait in young and older adults.</p><dl><dt>Question</dt><dd>Does noisy galvanic vestibular stimulation improve balance and gait, and does the effect differ with age?</dd><dt>Data</dt><dd>Laboratory balance and gait trials with young and older adult participants (planned).</dd><dt>Approach</dt><dd>Protocol design and institutional review board application at Central Michigan University.</dd><dt>My contribution</dt><dd>Designing the study protocol and preparing the ethics application.</dd><dt>Status</dt><dd>Study in design. No data collected yet.</dd><dt>Methods</dt><dd>Study design and ethics</dd></dl></article>
+      <article class="nocase" id="p-wic"><h3>Dietary metal exposure in young children</h3><p class="status wip"><i></i>Manuscript in preparation</p><p>Estimating how much lead, cadmium and inorganic arsenic children take in through food from infancy to age five.</p><dl><dt>Question</dt><dd>How does daily dietary exposure to toxic metals change with age across early childhood, and what feeding practices predict it?</dd><dt>Data</dt><dd>The WIC Infant and Toddler Feeding Practices Study-2 (ITFPS-2).</dd><dt>Approach</dt><dd>Daily exposure estimates per kilogram of body weight at 13 time points from 1 to 60 months, and age trajectories for each metal.</dd><dt>My contribution</dt><dd>Working on the exposure analysis and the manuscript with a faculty supervisor.</dd><dt>Status</dt><dd>Analysis and manuscript in progress with faculty.</dd><dt>Methods</dt><dd>Exposure trajectory modelling</dd></dl></article>
+      <article class="nocase" id="p-atlas"><h3>Indian ASCVD Genomic Atlas</h3><p class="status wip"><i></i>Catalog in progress</p><p>A catalog of atherosclerotic cardiovascular disease genes and variants in the Indian population.</p><dl><dt>Question</dt><dd>Which cardiovascular risk and drug-response variants matter in Indian populations, and how common are they?</dd><dt>Data</dt><dd>GenomeIndia data and public genomic datasets.</dd><dt>Approach</dt><dd>Candidate gene and variant curation, allele-frequency compilation, variant screening, pathway and inflammatory-mechanism annotation, and selection of pharmacogenetic markers.</dd><dt>My contribution</dt><dd>One of a team, as a research volunteer: gene and variant curation, allele-frequency compilation, GenomeIndia screening, pathway annotation and pharmacogenetic marker selection.</dd><dt>Status</dt><dd>Team project with the Department of Precision Medicine, SRM Trichy. Curation ongoing.</dd><dt>Methods</dt><dd>Variant curation and annotation</dd></dl></article>
+      <article class="nocase" id="p-opinion"><h3>Insight into the application of artificial intelligence in neurorehabilitation</h3><p class="status wip"><i></i>In peer review</p><p>A co-authored opinion article on where AI is useful in neurorehabilitation and where it is not yet.</p><dl><dt>Question</dt><dd>How is artificial intelligence being applied in neurorehabilitation, and what should the field watch for?</dd><dt>Data</dt><dd>Published literature.</dd><dt>Approach</dt><dd>Literature review and synthesis; co-authored opinion article, with reviewer revisions under way.</dd><dt>My contribution</dt><dd>Co-author. Handling reviewer comments and revisions.</dd><dt>Status</dt><dd>Submitted and in revision.</dd><dt>Methods</dt><dd>Evidence synthesis</dd></dl></article>
+      <article class="nocase" id="p-hosp"><h3>Hospital operations analytics</h3><p class="status"><i></i>Completed, 2025</p><p>Performance analysis and dashboards for hospital visit data, with automated reporting.</p><dl><dt>Question</dt><dd>Where are the optimisation opportunities in hospital operational data?</dd><dt>Data</dt><dd>Hospital visit and operational records from multiple sources, beyond spreadsheet row limits.</dd><dt>Approach</dt><dd>SQL analysis of performance metrics, Power BI dashboards for key indicators, and automated ETL and reporting.</dd><dt>My contribution</dt><dd>Wrote the SQL analysis, built the Power BI dashboards and automated the ETL and reporting workflow.</dd><dt>Result</dt><dd>Automated reporting cut manual reporting time by about 30%.</dd><dt>Methods</dt><dd>SQL and BI dashboards</dd><dt>Code</dt><dd><a href="https://github.com/Santhakumarramesh/Hospital-Visit-Analysis">View the code on GitHub</a></dd></dl></article>
+    </noscript>
+
+    <div class="sub" id="manuscripts">
+      <h3>Manuscript status</h3>
+      <p class="intro">Where each paper stands today. Nothing here is listed as published until it is.</p>
+      <table class="mtable needs-js">
+        <thead><tr><th scope="col">Paper</th><th scope="col">Type</th><th scope="col">Data</th><th scope="col">Status</th></tr></thead>
+        <tbody id="mrows"></tbody>
+      </table>
+      <noscript>
+        <table class="mtable">
+          <thead><tr><th scope="col">Paper</th><th scope="col">Type</th><th scope="col">Data</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+          <tr><td><a href="#p-tbi">Long-term cognitive outcomes after military traumatic brain injury</a></td><td>Original research</td><td>TBIMS National Database</td><td>Manuscript in preparation</td></tr>
+          <tr><td><a href="#p-metals">Heavy metals in blood and functional disability</a></td><td>Original research</td><td>NHANES 2011–2016</td><td>Manuscript in preparation</td></tr>
+          <tr><td><a href="#p-vets">Functional mobility patterns in veterans and non-veterans aged 60 and over</a></td><td>Original research</td><td>NHANES 2011–2016</td><td>Manuscript in preparation</td></tr>
+          <tr><td><a href="#p-wic">Dietary metal exposure in young children</a></td><td>Original research</td><td>WIC feeding study (ITFPS-2)</td><td>Manuscript in preparation</td></tr>
+          <tr><td><a href="#p-opinion">Insight into the application of artificial intelligence in neurorehabilitation</a></td><td>Opinion article</td><td>Published literature</td><td>In peer review</td></tr>
+          </tbody>
+        </table>
+      </noscript>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Research interests ===================== -->
+<section class="blk" id="interests">
+  <div class="wrap">
+    <h2>Research interests</h2>
+    <p class="intro">Where I want to take this work next. These are directions I am reading and building towards, not completed research.</p>
+    <div class="ints">
+      <div><h3>Computational neuroscience</h3><p>Models that connect measurable signals, from movement to cognition, to what is happening in the nervous system after injury or exposure.</p></div>
+      <div><h3>EEG and brain–computer interfaces</h3><p>Decoding intent and state from scalp recordings, and how interpretable machine learning can make those decoders trustworthy in rehabilitation.</p><a href="#lab" data-demo="t-eeg">Open the EEG rhythm explorer</a></div>
+      <div><h3>Human movement science</h3><p>Gait and balance as low-cost, repeatable markers of neurological health, measured outside the motion lab.</p><a href="#lab" data-demo="t-gait">Open the gait cycle demo</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Experience ===================== -->
+<section class="blk" id="experience">
+  <div class="wrap">
+    <h2>Experience and education</h2>
+    <div class="xp">
+      <div class="role-row">
+        <p class="when"><b>Current</b>Sep 2026 to present</p>
+        <div>
+          <h3>Data Scientist</h3>
+          <p class="org">Central Michigan University, Mount Pleasant, MI</p>
+          <ul>
+            <li>Run markerless gait and movement analysis of student participants with OpenCap, a smartphone-video 3D motion-capture platform.</li>
+            <li>Collect biomechanical data across walking, fast walking, squat and standing-march tasks, and manage participant sessions and data quality.</li>
+            <li>Process OpenCap kinematic outputs in Python to extract gait and balance features.</li>
+            <li>Designing a noisy galvanic vestibular stimulation study of balance and gait in young and older adults.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="role-row">
+        <p class="when"><b>Current</b>Oct 2026 to present</p>
+        <div>
+          <h3>Research Volunteer</h3>
+          <p class="org">Department of Precision Medicine, SRM Trichy, India</p>
+          <ul>
+            <li>Contribute to the Indian ASCVD Genomic Atlas, a catalog of atherosclerotic cardiovascular disease genes and variants in the Indian population.</li>
+            <li>Curate candidate genes and variants, compile allele-frequency estimates from public genomic datasets and screen variants in GenomeIndia data.</li>
+            <li>Annotate genes by biological pathway and inflammatory mechanism, and identify pharmacogenetic markers relevant to cardiovascular therapy.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="role-row">
+        <p class="when">Aug 2025 to Jul 2026</p>
+        <div>
+          <h3>Research Data Analyst</h3>
+          <p class="org">University at Buffalo, School of Public Health</p>
+          <ul>
+            <li>Analysed datasets of more than 10,000 records with SQL and Python for public health research and program evaluation.</li>
+            <li>Built predictive models (Random Forest, XGBoost) reaching over 85% accuracy to identify key health risk factors.</li>
+            <li>Automated data processing workflows, cutting manual analysis time by 30% across research programs.</li>
+            <li>Worked with epidemiologists, biostatisticians and program managers, and reported findings through dashboards, reports and presentations.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="role-row">
+        <p class="when">Jan 2025 to Dec 2025</p>
+        <div>
+          <h3>MPS, Data Science and Applications</h3>
+          <p class="org">University at Buffalo, New York. GPA 3.097</p>
+          <ul><li>Coursework: Statistical Data Mining, Deep Learning, Data Models and Query Language.</li></ul>
+        </div>
+      </div>
+      <div class="role-row">
+        <p class="when">Oct 2020 to May 2024</p>
+        <div>
+          <h3>B.E., Electronics and Communication</h3>
+          <p class="org">Rajalakshmi Engineering College, Chennai. CGPA 7.83</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Skills ===================== -->
+<section class="blk" id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="sk">
+      <div><h3>Machine learning</h3><p>Gradient boosting, XGBoost, Random Forest, logistic regression, k-nearest neighbours, neural networks, SHAP explainability, cross-validation, AUC and ROC analysis.</p></div>
+      <div><h3>Statistics and epidemiology</h3><p>Regression with covariate adjustment, hypothesis testing, latent class analysis, sensitivity analysis, cross-sectional and longitudinal research data.</p></div>
+      <div><h3>Healthcare and research data</h3><p>NHANES, TBIMS National Database, GenomeIndia, OpenCap motion-capture and gait data, clinical and public health datasets.</p></div>
+      <div><h3>Programming and data tools</h3><p>Python (pandas, NumPy, scikit-learn, statsmodels), R, SQL (PostgreSQL), Jupyter, Git, Anaconda.</p></div>
+      <div><h3>Data engineering</h3><p>ETL pipelines, cleaning and preprocessing, data integration, missing-data handling, quality assurance, workflow automation.</p></div>
+      <div><h3>Visualisation and communication</h3><p>Power BI, Tableau, matplotlib, seaborn, manuscript preparation, scientific writing, research presentations.</p></div>
+    </div>
+    <div class="certs">
+      <h3>Certifications</h3>
+      <ul>
+        <li>Tableau Desktop for Data Visualization <span>2025</span></li>
+        <li>Google Data Analytics Professional <span>2024</span></li>
+        <li>IBM Data Science Specialization <span>2024</span></li>
+        <li>SQL for Data Analysis and Business Intelligence <span>2024</span></li>
+        <li>Python for Data Science and Machine Learning <span>2023</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Contact ===================== -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Working on a health question with messy data?</h2>
+    <p>I am open to healthcare data science roles and research collaborations, especially in neurological outcomes, movement analysis, environmental exposure and genomics.</p>
+    <div class="acts">
+      <a class="btn" href="mailto:santhar1500@gmail.com?subject=Healthcare%20data%20science%20inquiry">Email me</a>
+      <a class="btn ghost" href="Santhakumar_Ramesh_Resume_DataScientist.pdf" download>Download résumé</a>
+    </div>
+    <div class="lines">
+      <a href="mailto:santhar1500@gmail.com">santhar1500@gmail.com</a>
+      <a href="tel:+17164264451">+1 716-426-4451</a>
+      <a href="https://www.linkedin.com/in/ramesh-santhakumar" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/Santhakumarramesh" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </div>
 </section>
 </main>
-<footer class="bg-slate-950 border-t border-white/5 py-10 sm:py-12 px-4 sm:px-6">
-<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto font-['Inter'] text-sm tracking-wide">
-<div class="flex flex-col items-center md:items-start gap-2">
-<span class="font-['Space_Grotesk'] font-bold text-slate-200 text-lg">Santhakumar Ramesh</span>
-<div class="text-slate-500 text-center md:text-left">
-<p class="font-semibold text-slate-300 tracking-wide">© <time datetime="2026">2026</time> Santhakumar Ramesh</p>
-<p class="text-xs mt-1.5 text-slate-500">Data Analyst Portfolio · September 2026</p>
-</div>
-</div>
-<div class="flex flex-wrap justify-center md:justify-end gap-x-8 gap-y-2">
-<a class="text-slate-500 hover:text-blue-300 hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-300" href="https://github.com/Santhakumarramesh" target="_blank" rel="noopener noreferrer">GitHub</a>
-<a class="text-slate-500 hover:text-blue-300 hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-300" href="https://www.linkedin.com/in/santhakumar-ramesh" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<a class="text-slate-500 hover:text-blue-300 hover:underline decoration-blue-500/50 underline-offset-4 transition-all duration-300" href="mailto:santhar1500@gmail.com?subject=Data%20Analyst%20role%20inquiry">Email</a>
-</div>
-</div>
-</footer>
-</body></html>
+
+<footer><div class="wrap">© 2026 Santhakumar Ramesh. Mount Pleasant, MI.</div></footer>
+
+<script src="assets/js/content.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/demos.js" defer></script>
+</body>
+</html>
